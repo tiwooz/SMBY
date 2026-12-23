@@ -1,0 +1,339 @@
+{
+	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
+	"BUILD_DIR" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-build/SDL2_mixer_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src",
+	"CMAKE_EXECUTABLE" : "C:/Program Files/CMake/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : 
+	[
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/CMakeLists.txt",
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/cmake/PrivateSdlFunctions.cmake",
+		"C:/Program Files/CMake/share/cmake-4.3/Modules/CheckIncludeFile.cmake",
+		"C:/Program Files/CMake/share/cmake-4.3/Modules/CheckSymbolExists.cmake",
+		"C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDependentOption.cmake",
+		"C:/Program Files/CMake/share/cmake-4.3/Modules/CMakePackageConfigHelpers.cmake",
+		"C:/Program Files/CMake/share/cmake-4.3/Modules/WriteBasicConfigVersionFile.cmake",
+		"C:/Program Files/CMake/share/cmake-4.3/Modules/GNUInstallDirs.cmake",
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/cmake/PkgConfigHelper.cmake"
+	],
+	"CMAKE_SOURCE_DIR" : "C:/Users/Pusheen/code/videdev/SMBY",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-build/SDL2_mixer_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "SDL2_mixer_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/load_aiff.h",
+			"Mu",
+			"7BKDUH75IW/moc_load_aiff.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/load_voc.h",
+			"Mu",
+			"7BKDUH75IW/moc_load_voc.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/mp3utils.h",
+			"Mu",
+			"7BKDUH75IW/moc_mp3utils.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_cmd.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_cmd.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_drflac.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_drflac.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_flac.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_flac.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_fluidsynth.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_fluidsynth.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_gme.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_gme.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_minimp3.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_minimp3.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_modplug.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_modplug.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_mpg123.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_mpg123.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_nativemidi.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_nativemidi.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_ogg.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_ogg.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_opus.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_opus.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_timidity.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_timidity.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_wav.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_wav.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_wavpack.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_wavpack.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_xmp.h",
+			"Mu",
+			"7BKDUH75IW/moc_music_xmp.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/effects_internal.h",
+			"Mu",
+			"UVLADIE3JM/moc_effects_internal.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/mixer.h",
+			"Mu",
+			"UVLADIE3JM/moc_mixer.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/music.h",
+			"Mu",
+			"UVLADIE3JM/moc_music.cpp",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/utils.h",
+			"Mu",
+			"UVLADIE3JM/moc_utils.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-build/SDL2_mixer_autogen/include",
+	"MOC_COMPILATION_FILE" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-build/SDL2_mixer_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"BUILD_SDL",
+		"DLL_EXPORT",
+		"MUSIC_MP3_MINIMP3",
+		"MUSIC_OGG",
+		"MUSIC_WAV",
+		"NOMINMAX",
+		"OGG_USE_STB",
+		"SDL_BUILD_MAJOR_VERSION=2",
+		"SDL_BUILD_MICRO_VERSION=0",
+		"SDL_BUILD_MINOR_VERSION=8",
+		"WIN32",
+		"WIN32_LEAN_AND_MEAN",
+		"_CRT_SECURE_NO_WARNINGS"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/include",
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src",
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs",
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2-build/include",
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2-build/include/SDL2",
+		"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2-build/include-config-debug/SDL2"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : [],
+	"MOC_PREDEFS_FILE" : "",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 11,
+	"PARSE_CACHE_FILE" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-build/CMakeFiles/SDL2_mixer_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "C:/Qt/5.15.2/msvc2019_64/bin/moc.exe",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 5,
+	"QT_VERSION_MINOR" : 15,
+	"SETTINGS_FILE" : "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-build/CMakeFiles/SDL2_mixer_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/load_aiff.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/load_voc.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/mp3utils.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_cmd.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_drflac.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_flac.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_fluidsynth.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_gme.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_minimp3.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_modplug.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_mpg123.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_nativemidi.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_ogg.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_ogg_stb.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_opus.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_timidity.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_wav.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_wavpack.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_xmp.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/effect_position.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/effect_stereoreverse.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/effects_internal.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/mixer.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/music.c",
+			"Mu",
+			null
+		],
+		[
+			"C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/utils.c",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}

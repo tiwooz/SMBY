@@ -1,0 +1,13 @@
+gfxwidth=128
+gfxheight=124
+width=82
+height=96
+health=300
+fireballdmg=0
+hammerdmg=10
+shelldmg=0
+sworddmg=0
+iceballdmg=0
+explosiondmg=0
+blockhitdmg=0
+tailspindmg=0

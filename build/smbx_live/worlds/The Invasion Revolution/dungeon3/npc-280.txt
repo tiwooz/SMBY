@@ -1,0 +1,2 @@
+health=8
+jumpdmg=1

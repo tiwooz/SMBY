@@ -1,0 +1,6 @@
+width=68
+height=48
+gfxwidth=68
+gfxheight=48
+instantkill=1
+grabtop=0

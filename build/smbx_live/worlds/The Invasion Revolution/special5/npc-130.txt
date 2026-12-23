@@ -1,0 +1,7 @@
+framestyle=0
+playerblocktop=0
+npcblock1=0
+npcblocktop=0
+grabtop=0
+nofireball=0
+spinjump=1

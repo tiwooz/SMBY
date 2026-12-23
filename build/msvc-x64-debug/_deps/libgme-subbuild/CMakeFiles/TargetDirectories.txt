@@ -1,0 +1,3 @@
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/CMakeFiles/libgme-populate.dir
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/CMakeFiles/rebuild_cache.dir

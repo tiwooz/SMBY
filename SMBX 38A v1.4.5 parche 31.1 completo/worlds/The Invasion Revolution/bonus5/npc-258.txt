@@ -1,0 +1,6 @@
+gfxwidth=32
+gfxheight=42
+frames=4
+framestyle=5
+width=32
+height=42

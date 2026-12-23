@@ -1,0 +1,5 @@
+frames=1
+gfxwidth=800
+gfxheight=600
+width=800
+height=600

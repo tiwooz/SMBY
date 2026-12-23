@@ -1,0 +1,5 @@
+height=32
+width=22
+gfxheight=32
+gfxwidth=22
+noyoshi=1

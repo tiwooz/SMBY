@@ -1,0 +1,10 @@
+gfxwidth=96
+gfxheight=96
+width=36
+height=96
+health=18
+jumpdmg=3
+hammerdmg=3
+shelldmg=3
+sworddmg=3
+explosiondmg=5

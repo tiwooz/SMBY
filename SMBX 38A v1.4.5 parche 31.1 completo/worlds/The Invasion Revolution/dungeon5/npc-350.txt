@@ -1,0 +1,12 @@
+health=45
+fireballdmg=3
+jumpdmg=5
+hammerdmg=7
+shelldmg=7
+iceballdmg=0
+explosiondmg=5
+blockhitdmg=5
+tailspindmg=0
+noiceball=1
+noleaf=1
+spinjump=0

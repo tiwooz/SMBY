@@ -1,0 +1,3 @@
+width=34
+height=52
+gfxoffsety=1

@@ -1,0 +1,58 @@
+SDL2_mixer_autogen/timestamp: \
+	C:/Program\ Files/CMake/share/cmake-4.3/Modules/CMakeDependentOption.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.3/Modules/CMakePackageConfigHelpers.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.3/Modules/CheckIncludeFile.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.3/Modules/CheckSymbolExists.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.3/Modules/GNUInstallDirs.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.3/Modules/WriteBasicConfigVersionFile.cmake \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/CMakeLists.txt \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/cmake/PkgConfigHelper.cmake \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/cmake/PrivateSdlFunctions.cmake \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/load_aiff.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/load_aiff.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/load_voc.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/load_voc.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/mp3utils.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/mp3utils.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_cmd.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_cmd.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_drflac.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_drflac.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_flac.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_flac.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_fluidsynth.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_fluidsynth.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_gme.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_gme.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_minimp3.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_minimp3.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_modplug.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_modplug.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_mpg123.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_mpg123.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_nativemidi.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_nativemidi.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_ogg.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_ogg.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_ogg_stb.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_opus.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_opus.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_timidity.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_timidity.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_wav.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_wav.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_wavpack.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_wavpack.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_xmp.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/codecs/music_xmp.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/effect_position.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/effect_stereoreverse.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/effects_internal.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/effects_internal.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/mixer.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/mixer.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/music.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/music.h \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/utils.c \
+	C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-src/src/utils.h \
+	C:/Program\ Files/CMake/bin/cmake.exe

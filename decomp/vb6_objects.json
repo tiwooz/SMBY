@@ -1,0 +1,481 @@
+{
+  "project_name": "SMBXR",
+  "loader_submain": "0x474614",
+  "real_entry_va": "0x4771bc",
+  "object_count": 47,
+  "module_count": 24,
+  "form_count": 23,
+  "gui_table_va": "0x410ab0",
+  "objects": [
+    {
+      "index": 0,
+      "name": "ぽえ",
+      "hex_id": "a4dda4a8",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cd2c",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 1,
+      "name": "ろい",
+      "hex_id": "a4eda4a4",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cc6c",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 2,
+      "name": "んあ",
+      "hex_id": "a4f3a4a2",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40ccac",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 3,
+      "name": "ぶう",
+      "hex_id": "a4d6a4a6",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cc2c",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 4,
+      "name": "どか",
+      "hex_id": "a4c9a4ab",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40ccec",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 5,
+      "name": "ぼえ",
+      "hex_id": "a4dca4a8",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cbf0",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 6,
+      "name": "ずぎ",
+      "hex_id": "a4baa4ae",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cb04",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 7,
+      "name": "ぷう",
+      "hex_id": "a4d7a4a6",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cb3c",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 8,
+      "name": "びが",
+      "hex_id": "a4d3a4ac",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40d228",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 9,
+      "name": "たぐ",
+      "hex_id": "a4bfa4b0",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40d404",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 10,
+      "name": "いあ",
+      "hex_id": "a4a4a4a2",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cbb4",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 11,
+      "name": "まえ",
+      "hex_id": "a4dea4a8",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cff8",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 12,
+      "name": "いぐ",
+      "hex_id": "a4a4a4b0",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cdb4",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 13,
+      "name": "とか",
+      "hex_id": "a4c8a4ab",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cb78",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 14,
+      "name": "ふお",
+      "hex_id": "a4d5a4aa",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40ce84",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 15,
+      "name": "ぱが",
+      "hex_id": "a4d1a4ac",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40d17c",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 16,
+      "name": "げ",
+      "hex_id": "a4b2",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40ced8",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 17,
+      "name": "なか",
+      "hex_id": "a4caa4ab",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cd70",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 18,
+      "name": "やあ",
+      "hex_id": "a4e4a4a2",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40ce3c",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 19,
+      "name": "ああ",
+      "hex_id": "a4a2a4a2",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40d05c",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 20,
+      "name": "ぜぎ",
+      "hex_id": "a4bca4ae",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40d2e4",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 21,
+      "name": "ぞぎ",
+      "hex_id": "a4bea4ae",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cf94",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 22,
+      "name": "そぐ",
+      "hex_id": "a4bda4b0",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cf34",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 23,
+      "name": "ぎき",
+      "hex_id": "a4aea4ad",
+      "kind": "Module",
+      "obj_type": "0x0",
+      "obj_info_va": "0x40cdf8",
+      "method_count": 0,
+      "method_names_va": "0x0"
+    },
+    {
+      "index": 24,
+      "name": "む",
+      "hex_id": "a4e0",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40d5ac",
+      "method_count": 6,
+      "method_names_va": "0x41c9dc"
+    },
+    {
+      "index": 25,
+      "name": "みえ",
+      "hex_id": "a4dfa4a8",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40dcc0",
+      "method_count": 22,
+      "method_names_va": "0x41c9f4"
+    },
+    {
+      "index": 26,
+      "name": "ふう",
+      "hex_id": "a4d5a4a6",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x4111e0",
+      "method_count": 75,
+      "method_names_va": "0x41ca4c"
+    },
+    {
+      "index": 27,
+      "name": "ぱお",
+      "hex_id": "a4d1a4aa",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x414718",
+      "method_count": 124,
+      "method_names_va": "0x41cb78"
+    },
+    {
+      "index": 28,
+      "name": "びお",
+      "hex_id": "a4d3a4aa",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x411934",
+      "method_count": 67,
+      "method_names_va": "0x41cd68"
+    },
+    {
+      "index": 29,
+      "name": "せぎ",
+      "hex_id": "a4bba4ae",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x415eb8",
+      "method_count": 128,
+      "method_names_va": "0x41ce74"
+    },
+    {
+      "index": 30,
+      "name": "ひお",
+      "hex_id": "a4d2a4aa",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40fca0",
+      "method_count": 78,
+      "method_names_va": "0x41d074"
+    },
+    {
+      "index": 31,
+      "name": "ぺえ",
+      "hex_id": "a4daa4a8",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40f740",
+      "method_count": 47,
+      "method_names_va": "0x41d1ac"
+    },
+    {
+      "index": 32,
+      "name": "ほえ",
+      "hex_id": "a4dba4a8",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x41329c",
+      "method_count": 113,
+      "method_names_va": "0x41d268"
+    },
+    {
+      "index": 33,
+      "name": "ぱう",
+      "hex_id": "a4d1a4a6",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40e454",
+      "method_count": 37,
+      "method_names_va": "0x41d42c"
+    },
+    {
+      "index": 34,
+      "name": "ふが",
+      "hex_id": "a4d5a4ac",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x419614",
+      "method_count": 138,
+      "method_names_va": "0x41d4c0"
+    },
+    {
+      "index": 35,
+      "name": "たぎ",
+      "hex_id": "a4bfa4ae",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x41a990",
+      "method_count": 168,
+      "method_names_va": "0x41d6e8"
+    },
+    {
+      "index": 36,
+      "name": "めえ",
+      "hex_id": "a4e1a4a8",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40f1e8",
+      "method_count": 35,
+      "method_names_va": "0x41d988"
+    },
+    {
+      "index": 37,
+      "name": "へう",
+      "hex_id": "a4d8a4a6",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40e884",
+      "method_count": 17,
+      "method_names_va": "0x41da14"
+    },
+    {
+      "index": 38,
+      "name": "むえ",
+      "hex_id": "a4e0a4a8",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x413cbc",
+      "method_count": 54,
+      "method_names_va": "0x41da58"
+    },
+    {
+      "index": 39,
+      "name": "ぶが",
+      "hex_id": "a4d6a4ac",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x412998",
+      "method_count": 52,
+      "method_names_va": "0x41db30"
+    },
+    {
+      "index": 40,
+      "name": "にか",
+      "hex_id": "a4cba4ab",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x4178ac",
+      "method_count": 45,
+      "method_names_va": "0x41dc00"
+    },
+    {
+      "index": 41,
+      "name": "ねか",
+      "hex_id": "a4cda4ab",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40ed04",
+      "method_count": 28,
+      "method_names_va": "0x41dcb4"
+    },
+    {
+      "index": 42,
+      "name": "ぬか",
+      "hex_id": "a4cca4ab",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x41527c",
+      "method_count": 70,
+      "method_names_va": "0x41dd24"
+    },
+    {
+      "index": 43,
+      "name": "ぶお",
+      "hex_id": "a4d6a4aa",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40e04c",
+      "method_count": 0,
+      "method_names_va": "0x1a576358"
+    },
+    {
+      "index": 44,
+      "name": "ぴう",
+      "hex_id": "a4d4a4a6",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x4186bc",
+      "method_count": 68,
+      "method_names_va": "0x41de3c"
+    },
+    {
+      "index": 45,
+      "name": "きき",
+      "hex_id": "a4ada4ad",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x416b48",
+      "method_count": 94,
+      "method_names_va": "0x41df4c"
+    },
+    {
+      "index": 46,
+      "name": "はか",
+      "hex_id": "a4cfa4ab",
+      "kind": "Form",
+      "obj_type": "0x2",
+      "obj_info_va": "0x40d9f4",
+      "method_count": 9,
+      "method_names_va": "0x41e0c4"
+    }
+  ]
+}

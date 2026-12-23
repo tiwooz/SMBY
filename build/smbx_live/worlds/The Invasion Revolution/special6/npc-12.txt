@@ -1,0 +1,2 @@
+width=32
+instantkill=1

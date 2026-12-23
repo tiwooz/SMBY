@@ -1,0 +1,8 @@
+height=32
+width=128
+gfxheight=42
+gfxwidth=128
+gfxoffsety=10
+framestyle=0
+framespeed=4
+frames=2

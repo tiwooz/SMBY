@@ -1,0 +1,8 @@
+height=56
+width=44
+gfxheight=64
+gfxwidth=48
+score=4
+nofireball=1
+noyoshi=1
+noblockcollision=1

@@ -1,0 +1,8 @@
+health=8
+fireballdmg=0
+jumpdmg=1
+hammerdmg=0
+shelldmg=0
+explosiondmg=1
+blockhitdmg=0
+tailspindmg=1

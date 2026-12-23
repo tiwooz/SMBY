@@ -1,0 +1,6 @@
+gfxwidth=64
+gfxheight=64
+width=48
+height=54
+speed=2
+grabtop=0

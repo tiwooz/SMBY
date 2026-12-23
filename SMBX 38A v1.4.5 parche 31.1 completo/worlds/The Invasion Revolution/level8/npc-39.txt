@@ -1,0 +1,11 @@
+gfxwidth=40
+gfxheight=70
+gfxoffsety=0
+width=32
+height=64
+health=5
+hammerdmg=1
+shelldmg=1
+sworddmg=1
+explosiondmg=1
+blockhitdmg=1

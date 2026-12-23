@@ -1,0 +1,6 @@
+height=48
+width=60
+gfxheight=64
+gfxwidth=64
+score=3
+noyoshi=1

@@ -1,0 +1,9 @@
+gfxwidth=64
+gfxheight=64
+width=64
+height=64
+health=45
+explosiondmg=7
+nofireball=1
+noiceball=1
+jumphurt=1

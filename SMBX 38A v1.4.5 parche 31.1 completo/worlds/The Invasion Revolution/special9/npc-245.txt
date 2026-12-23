@@ -1,0 +1,8 @@
+height=48
+width=32
+gfxheight=48
+gfxwidth=32
+framestyle=1
+framespeed=12
+frames=2
+playerblocktop=1

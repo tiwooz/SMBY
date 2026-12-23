@@ -1,0 +1,41 @@
+<RCC>
+  <qresource prefix="/editor">
+    <file>app_icon.png</file>
+    <file>bottom_bgo.png</file>
+    <file>bottom_blocks.png</file>
+    <file>bottom_eraser.png</file>
+    <file>bottom_gear.png</file>
+    <file>bottom_liquids.png</file>
+    <file>bottom_npc.png</file>
+    <file>bottom_section.png</file>
+    <file>bottom_warps.png</file>
+    <file>cat_minus.png</file>
+    <file>cat_plus.png</file>
+    <file>checkbox_checked.png</file>
+    <file>checkbox_unchecked.png</file>
+    <file>prop_boundry.png</file>
+    <file>prop_luigi.png</file>
+    <file>prop_mario.png</file>
+    <file>scroll_down.png</file>
+    <file>scroll_up.png</file>
+    <file>tool_area.png</file>
+    <file>tool_bucket.png</file>
+    <file>tool_copy.png</file>
+    <file>tool_draw.png</file>
+    <file>tool_ellipse.png</file>
+    <file>tool_fliph.png</file>
+    <file>tool_flipv.png</file>
+    <file>tool_grid.png</file>
+    <file>tool_layer1.png</file>
+    <file>tool_layer2.png</file>
+    <file>tool_layer3.png</file>
+    <file>tool_layer4.png</file>
+    <file>tool_layer5.png</file>
+    <file>tool_line.png</file>
+    <file>tool_paste.png</file>
+    <file>tool_plus.png</file>
+    <file>tool_rect.png</file>
+    <file>tool_resize.png</file>
+    <file>tool_select.png</file>
+  </qresource>
+</RCC>

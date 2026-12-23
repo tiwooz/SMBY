@@ -1,0 +1,5 @@
+height=26
+width=32
+gfxheight=30
+gfxwidth=32
+gfxoffsety=0

@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+2 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/sdl2_mixer-build/CMakeFiles/SDL2_mixer.dir/embed.manifest"

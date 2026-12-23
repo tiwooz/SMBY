@@ -1,0 +1,11 @@
+height=48
+width=48
+gfxheight=62
+gfxwidth=64
+gfxoffsety=6
+score=3
+noyoshi=1
+noiceball=1
+noblockcollision=1
+jumphurt=1
+foreground=0

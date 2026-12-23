@@ -1,0 +1,7 @@
+width=64
+height=32
+gfxwidth=64
+gfxheight=32
+frames=2
+framespeed=4
+framestyle=1

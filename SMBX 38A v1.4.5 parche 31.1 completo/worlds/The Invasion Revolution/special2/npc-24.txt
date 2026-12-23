@@ -1,0 +1,4 @@
+playerblocktop=1
+grabtop=1
+nohurt=1
+immortal=1

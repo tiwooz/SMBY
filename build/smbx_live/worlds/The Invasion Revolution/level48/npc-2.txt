@@ -1,0 +1,7 @@
+height=48
+width=60
+gfxheight=64
+gfxwidth=64
+score=3
+cliffturn=1
+noyoshi=1

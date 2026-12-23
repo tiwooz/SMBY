@@ -1,0 +1,1845 @@
+{
+  "total": 228,
+  "verified_thunks": 228,
+  "by_dll": {
+    "gdi32": 6,
+    "FreeImage.dll": 23,
+    "SDL2MixerVB.dll": 87,
+    "winmm.dll": 8,
+    "kernel32": 1,
+    "user32": 42,
+    "oleaut32": 1,
+    "comdlg32": 3,
+    "Shell32": 14,
+    "imm32.dll": 14,
+    "ole32.dll": 1,
+    "oleaut32.dll": 7,
+    "advapi32.dll": 21
+  },
+  "apis": [
+    {
+      "index": 0,
+      "dll": "gdi32",
+      "func": "Polygon",
+      "desc_va": "0x4328cc",
+      "thunk_va": "0x4328e4",
+      "verified_stub": true
+    },
+    {
+      "index": 1,
+      "dll": "gdi32",
+      "func": "CreateDIBSection",
+      "desc_va": "0x429ffc",
+      "thunk_va": "0x42a014",
+      "verified_stub": true
+    },
+    {
+      "index": 2,
+      "dll": "gdi32",
+      "func": "DeleteObject",
+      "desc_va": "0x429fb0",
+      "thunk_va": "0x429fc8",
+      "verified_stub": true
+    },
+    {
+      "index": 3,
+      "dll": "gdi32",
+      "func": "SelectObject",
+      "desc_va": "0x429f68",
+      "thunk_va": "0x429f80",
+      "verified_stub": true
+    },
+    {
+      "index": 4,
+      "dll": "gdi32",
+      "func": "GetObjectA",
+      "desc_va": "0x429f20",
+      "thunk_va": "0x429f38",
+      "verified_stub": true
+    },
+    {
+      "index": 5,
+      "dll": "gdi32",
+      "func": "CreateCompatibleDC",
+      "desc_va": "0x429eec",
+      "thunk_va": "0x429f04",
+      "verified_stub": true
+    },
+    {
+      "index": 6,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_AcquireMemory@12",
+      "desc_va": "0x429ea0",
+      "thunk_va": "0x429eb8",
+      "verified_stub": true
+    },
+    {
+      "index": 7,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_SaveToMemory@16",
+      "desc_va": "0x429e4c",
+      "thunk_va": "0x429e64",
+      "verified_stub": true
+    },
+    {
+      "index": 8,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_LoadFromMemory@12",
+      "desc_va": "0x429df8",
+      "thunk_va": "0x429e10",
+      "verified_stub": true
+    },
+    {
+      "index": 9,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_CloseMemory@4",
+      "desc_va": "0x429da0",
+      "thunk_va": "0x429db8",
+      "verified_stub": true
+    },
+    {
+      "index": 10,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_GetFileTypeFromMemory@8",
+      "desc_va": "0x429d4c",
+      "thunk_va": "0x429d64",
+      "verified_stub": true
+    },
+    {
+      "index": 11,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_OpenMemory@8",
+      "desc_va": "0x429ce0",
+      "thunk_va": "0x429cf8",
+      "verified_stub": true
+    },
+    {
+      "index": 12,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_PreMultiplyWithAlpha@4",
+      "desc_va": "0x429c90",
+      "thunk_va": "0x429ca8",
+      "verified_stub": true
+    },
+    {
+      "index": 13,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_ConvertTo32Bits@4",
+      "desc_va": "0x429c34",
+      "thunk_va": "0x429c4c",
+      "verified_stub": true
+    },
+    {
+      "index": 14,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_ConvertTo24Bits@4",
+      "desc_va": "0x429bdc",
+      "thunk_va": "0x429bf4",
+      "verified_stub": true
+    },
+    {
+      "index": 15,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_ColorQuantize@8",
+      "desc_va": "0x429b84",
+      "thunk_va": "0x429b9c",
+      "verified_stub": true
+    },
+    {
+      "index": 16,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_GetBits@4",
+      "desc_va": "0x429b50",
+      "thunk_va": "0x429b68",
+      "verified_stub": true
+    },
+    {
+      "index": 17,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_Save@16",
+      "desc_va": "0x429b00",
+      "thunk_va": "0x429b18",
+      "verified_stub": true
+    },
+    {
+      "index": 18,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_HasPixels@4",
+      "desc_va": "0x429ab4",
+      "thunk_va": "0x429acc",
+      "verified_stub": true
+    },
+    {
+      "index": 19,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_ConvertFromRawBits@36",
+      "desc_va": "0x429a64",
+      "thunk_va": "0x429a7c",
+      "verified_stub": true
+    },
+    {
+      "index": 20,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_ConvertToRawBits@32",
+      "desc_va": "0x429a08",
+      "thunk_va": "0x429a20",
+      "verified_stub": true
+    },
+    {
+      "index": 21,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_GetInfo@4",
+      "desc_va": "0x4299b0",
+      "thunk_va": "0x4299c8",
+      "verified_stub": true
+    },
+    {
+      "index": 22,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_GetColorsUsed@4",
+      "desc_va": "0x42996c",
+      "thunk_va": "0x429984",
+      "verified_stub": true
+    },
+    {
+      "index": 23,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_Allocate@24",
+      "desc_va": "0x429918",
+      "thunk_va": "0x429930",
+      "verified_stub": true
+    },
+    {
+      "index": 24,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_Load@12",
+      "desc_va": "0x4298c8",
+      "thunk_va": "0x4298e0",
+      "verified_stub": true
+    },
+    {
+      "index": 25,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_GetPitch@4",
+      "desc_va": "0x42987c",
+      "thunk_va": "0x429894",
+      "verified_stub": true
+    },
+    {
+      "index": 26,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_Unload@4",
+      "desc_va": "0x42982c",
+      "thunk_va": "0x429844",
+      "verified_stub": true
+    },
+    {
+      "index": 27,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_GetHeight@4",
+      "desc_va": "0x4297e0",
+      "thunk_va": "0x4297f8",
+      "verified_stub": true
+    },
+    {
+      "index": 28,
+      "dll": "FreeImage.dll",
+      "func": "_FreeImage_GetWidth@4",
+      "desc_va": "0x429790",
+      "thunk_va": "0x4297a8",
+      "verified_stub": true
+    },
+    {
+      "index": 29,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_RWcloseVB6",
+      "desc_va": "0x428910",
+      "thunk_va": "0x428928",
+      "verified_stub": true
+    },
+    {
+      "index": 30,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_RWwriteVB6",
+      "desc_va": "0x4288ac",
+      "thunk_va": "0x4288c4",
+      "verified_stub": true
+    },
+    {
+      "index": 31,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_RWreadVB6",
+      "desc_va": "0x428864",
+      "thunk_va": "0x42887c",
+      "verified_stub": true
+    },
+    {
+      "index": 32,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_RWtellVB6",
+      "desc_va": "0x42881c",
+      "thunk_va": "0x428834",
+      "verified_stub": true
+    },
+    {
+      "index": 33,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_RWseekVB6",
+      "desc_va": "0x4287d4",
+      "thunk_va": "0x4287ec",
+      "verified_stub": true
+    },
+    {
+      "index": 34,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_FreeRWVB6",
+      "desc_va": "0x42878c",
+      "thunk_va": "0x4287a4",
+      "verified_stub": true
+    },
+    {
+      "index": 35,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_AllocRWVB6",
+      "desc_va": "0x428744",
+      "thunk_va": "0x42875c",
+      "verified_stub": true
+    },
+    {
+      "index": 36,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_RWFromMemVB6",
+      "desc_va": "0x4286f8",
+      "thunk_va": "0x428710",
+      "verified_stub": true
+    },
+    {
+      "index": 37,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_RWFromFileVB6",
+      "desc_va": "0x4286ac",
+      "thunk_va": "0x4286c4",
+      "verified_stub": true
+    },
+    {
+      "index": 38,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_SetLockMIDIArgs",
+      "desc_va": "0x428660",
+      "thunk_va": "0x428678",
+      "verified_stub": true
+    },
+    {
+      "index": 39,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_SetMidiDevice",
+      "desc_va": "0x428614",
+      "thunk_va": "0x42862c",
+      "verified_stub": true
+    },
+    {
+      "index": 40,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_setSetDefaults",
+      "desc_va": "0x4285c8",
+      "thunk_va": "0x4285e0",
+      "verified_stub": true
+    },
+    {
+      "index": 41,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_setScaleMod",
+      "desc_va": "0x428574",
+      "thunk_va": "0x42858c",
+      "verified_stub": true
+    },
+    {
+      "index": 42,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_getScaleMod",
+      "desc_va": "0x428534",
+      "thunk_va": "0x42854c",
+      "verified_stub": true
+    },
+    {
+      "index": 43,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_setVibrato",
+      "desc_va": "0x4284e4",
+      "thunk_va": "0x4284fc",
+      "verified_stub": true
+    },
+    {
+      "index": 44,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_getVibrato",
+      "desc_va": "0x428494",
+      "thunk_va": "0x4284ac",
+      "verified_stub": true
+    },
+    {
+      "index": 45,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_setTremolo",
+      "desc_va": "0x428444",
+      "thunk_va": "0x42845c",
+      "verified_stub": true
+    },
+    {
+      "index": 46,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_getTremolo",
+      "desc_va": "0x4283f4",
+      "thunk_va": "0x42840c",
+      "verified_stub": true
+    },
+    {
+      "index": 47,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_setBankID",
+      "desc_va": "0x4283a4",
+      "thunk_va": "0x4283bc",
+      "verified_stub": true
+    },
+    {
+      "index": 48,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_ADLMIDI_getBankID",
+      "desc_va": "0x428354",
+      "thunk_va": "0x42836c",
+      "verified_stub": true
+    },
+    {
+      "index": 49,
+      "dll": "SDL2MixerVB.dll",
+      "func": "MIX_Timidity_addToPathList",
+      "desc_va": "0x428304",
+      "thunk_va": "0x42831c",
+      "verified_stub": true
+    },
+    {
+      "index": 50,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_CloseAudio",
+      "desc_va": "0x4282b0",
+      "thunk_va": "0x4282c8",
+      "verified_stub": true
+    },
+    {
+      "index": 51,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetChunk",
+      "desc_va": "0x428268",
+      "thunk_va": "0x428280",
+      "verified_stub": true
+    },
+    {
+      "index": 52,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_PlayingMusic",
+      "desc_va": "0x428220",
+      "thunk_va": "0x428238",
+      "verified_stub": true
+    },
+    {
+      "index": 53,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_Playing",
+      "desc_va": "0x4281d4",
+      "thunk_va": "0x4281ec",
+      "verified_stub": true
+    },
+    {
+      "index": 54,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_SetMusicPosition",
+      "desc_va": "0x428178",
+      "thunk_va": "0x428190",
+      "verified_stub": true
+    },
+    {
+      "index": 55,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_PausedMusic",
+      "desc_va": "0x428128",
+      "thunk_va": "0x428140",
+      "verified_stub": true
+    },
+    {
+      "index": 56,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_RewindMusic",
+      "desc_va": "0x4280e0",
+      "thunk_va": "0x4280f8",
+      "verified_stub": true
+    },
+    {
+      "index": 57,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_ResumeMusic",
+      "desc_va": "0x428098",
+      "thunk_va": "0x4280b0",
+      "verified_stub": true
+    },
+    {
+      "index": 58,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_PauseMusic",
+      "desc_va": "0x428050",
+      "thunk_va": "0x428068",
+      "verified_stub": true
+    },
+    {
+      "index": 59,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_Paused",
+      "desc_va": "0x428008",
+      "thunk_va": "0x428020",
+      "verified_stub": true
+    },
+    {
+      "index": 60,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_Resume",
+      "desc_va": "0x427fa4",
+      "thunk_va": "0x427fbc",
+      "verified_stub": true
+    },
+    {
+      "index": 61,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_Pause",
+      "desc_va": "0x427f60",
+      "thunk_va": "0x427f78",
+      "verified_stub": true
+    },
+    {
+      "index": 62,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FadingChannel",
+      "desc_va": "0x427f1c",
+      "thunk_va": "0x427f34",
+      "verified_stub": true
+    },
+    {
+      "index": 63,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FadingMusic",
+      "desc_va": "0x427ed0",
+      "thunk_va": "0x427ee8",
+      "verified_stub": true
+    },
+    {
+      "index": 64,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FadeOutMusic",
+      "desc_va": "0x427e88",
+      "thunk_va": "0x427ea0",
+      "verified_stub": true
+    },
+    {
+      "index": 65,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FadeOutGroup",
+      "desc_va": "0x427e3c",
+      "thunk_va": "0x427e54",
+      "verified_stub": true
+    },
+    {
+      "index": 66,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FadeOutChannel",
+      "desc_va": "0x427de0",
+      "thunk_va": "0x427df8",
+      "verified_stub": true
+    },
+    {
+      "index": 67,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_ExpireChannel",
+      "desc_va": "0x427d94",
+      "thunk_va": "0x427dac",
+      "verified_stub": true
+    },
+    {
+      "index": 68,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_HaltMusic",
+      "desc_va": "0x427d48",
+      "thunk_va": "0x427d60",
+      "verified_stub": true
+    },
+    {
+      "index": 69,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_HaltGroup",
+      "desc_va": "0x427d00",
+      "thunk_va": "0x427d18",
+      "verified_stub": true
+    },
+    {
+      "index": 70,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_HaltChannel",
+      "desc_va": "0x427cb8",
+      "thunk_va": "0x427cd0",
+      "verified_stub": true
+    },
+    {
+      "index": 71,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_VolumeMusic",
+      "desc_va": "0x427c70",
+      "thunk_va": "0x427c88",
+      "verified_stub": true
+    },
+    {
+      "index": 72,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_VolumeChunk",
+      "desc_va": "0x427c28",
+      "thunk_va": "0x427c40",
+      "verified_stub": true
+    },
+    {
+      "index": 73,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_Volume",
+      "desc_va": "0x427be0",
+      "thunk_va": "0x427bf8",
+      "verified_stub": true
+    },
+    {
+      "index": 74,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FadeInChannelTimed",
+      "desc_va": "0x427b9c",
+      "thunk_va": "0x427bb4",
+      "verified_stub": true
+    },
+    {
+      "index": 75,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FadeInMusicPos",
+      "desc_va": "0x427b4c",
+      "thunk_va": "0x427b64",
+      "verified_stub": true
+    },
+    {
+      "index": 76,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FadeInMusic",
+      "desc_va": "0x427b00",
+      "thunk_va": "0x427b18",
+      "verified_stub": true
+    },
+    {
+      "index": 77,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_PlayMusic",
+      "desc_va": "0x427ab8",
+      "thunk_va": "0x427ad0",
+      "verified_stub": true
+    },
+    {
+      "index": 78,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_PlayChannelTimed",
+      "desc_va": "0x427a64",
+      "thunk_va": "0x427a7c",
+      "verified_stub": true
+    },
+    {
+      "index": 79,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GroupNewer",
+      "desc_va": "0x427a14",
+      "thunk_va": "0x427a2c",
+      "verified_stub": true
+    },
+    {
+      "index": 80,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GroupOldest",
+      "desc_va": "0x4279cc",
+      "thunk_va": "0x4279e4",
+      "verified_stub": true
+    },
+    {
+      "index": 81,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GroupCount",
+      "desc_va": "0x427984",
+      "thunk_va": "0x42799c",
+      "verified_stub": true
+    },
+    {
+      "index": 82,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GroupAvailable",
+      "desc_va": "0x42793c",
+      "thunk_va": "0x427954",
+      "verified_stub": true
+    },
+    {
+      "index": 83,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GroupChannels",
+      "desc_va": "0x4278f0",
+      "thunk_va": "0x427908",
+      "verified_stub": true
+    },
+    {
+      "index": 84,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GroupChannel",
+      "desc_va": "0x427898",
+      "thunk_va": "0x4278b0",
+      "verified_stub": true
+    },
+    {
+      "index": 85,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_ReserveChannels",
+      "desc_va": "0x42784c",
+      "thunk_va": "0x427864",
+      "verified_stub": true
+    },
+    {
+      "index": 86,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_SetReverseStereo",
+      "desc_va": "0x427800",
+      "thunk_va": "0x427818",
+      "verified_stub": true
+    },
+    {
+      "index": 87,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_SetDistance",
+      "desc_va": "0x4277b0",
+      "thunk_va": "0x4277c8",
+      "verified_stub": true
+    },
+    {
+      "index": 88,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_SetPosition",
+      "desc_va": "0x427768",
+      "thunk_va": "0x427780",
+      "verified_stub": true
+    },
+    {
+      "index": 89,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_SetPanning",
+      "desc_va": "0x427720",
+      "thunk_va": "0x427738",
+      "verified_stub": true
+    },
+    {
+      "index": 90,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetMusicCopyrightTag",
+      "desc_va": "0x4276cc",
+      "thunk_va": "0x4276e4",
+      "verified_stub": true
+    },
+    {
+      "index": 91,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetMusicAlbumTag",
+      "desc_va": "0x427678",
+      "thunk_va": "0x427690",
+      "verified_stub": true
+    },
+    {
+      "index": 92,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetMusicArtistTag",
+      "desc_va": "0x427628",
+      "thunk_va": "0x427640",
+      "verified_stub": true
+    },
+    {
+      "index": 93,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetMusicTitleTag",
+      "desc_va": "0x4275d8",
+      "thunk_va": "0x4275f0",
+      "verified_stub": true
+    },
+    {
+      "index": 94,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetMusicTitle",
+      "desc_va": "0x427588",
+      "thunk_va": "0x4275a0",
+      "verified_stub": true
+    },
+    {
+      "index": 95,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetMusicType",
+      "desc_va": "0x42753c",
+      "thunk_va": "0x427554",
+      "verified_stub": true
+    },
+    {
+      "index": 96,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetMusicDecoder",
+      "desc_va": "0x4274ec",
+      "thunk_va": "0x427504",
+      "verified_stub": true
+    },
+    {
+      "index": 97,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetNumMusicDecoders",
+      "desc_va": "0x4274a0",
+      "thunk_va": "0x4274b8",
+      "verified_stub": true
+    },
+    {
+      "index": 98,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetChunkDecoder",
+      "desc_va": "0x427450",
+      "thunk_va": "0x427468",
+      "verified_stub": true
+    },
+    {
+      "index": 99,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_GetNumChunkDecoders",
+      "desc_va": "0x427404",
+      "thunk_va": "0x42741c",
+      "verified_stub": true
+    },
+    {
+      "index": 100,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FreeMusic",
+      "desc_va": "0x4273b4",
+      "thunk_va": "0x4273cc",
+      "verified_stub": true
+    },
+    {
+      "index": 101,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_FreeChunk",
+      "desc_va": "0x42736c",
+      "thunk_va": "0x427384",
+      "verified_stub": true
+    },
+    {
+      "index": 102,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_LoadMUSType_RW",
+      "desc_va": "0x427314",
+      "thunk_va": "0x42732c",
+      "verified_stub": true
+    },
+    {
+      "index": 103,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_LoadMUS_RW_GME",
+      "desc_va": "0x4272c8",
+      "thunk_va": "0x4272e0",
+      "verified_stub": true
+    },
+    {
+      "index": 104,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_LoadMUS_RW_ARG",
+      "desc_va": "0x42727c",
+      "thunk_va": "0x427294",
+      "verified_stub": true
+    },
+    {
+      "index": 105,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_LoadMUS_RW",
+      "desc_va": "0x427230",
+      "thunk_va": "0x427248",
+      "verified_stub": true
+    },
+    {
+      "index": 106,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_LoadWAV_RW",
+      "desc_va": "0x4271e8",
+      "thunk_va": "0x427200",
+      "verified_stub": true
+    },
+    {
+      "index": 107,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_LoadWAV_VB6",
+      "desc_va": "0x4271a0",
+      "thunk_va": "0x4271b8",
+      "verified_stub": true
+    },
+    {
+      "index": 108,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_LoadMUS",
+      "desc_va": "0x427158",
+      "thunk_va": "0x427170",
+      "verified_stub": true
+    },
+    {
+      "index": 109,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_AllocateChannels",
+      "desc_va": "0x427114",
+      "thunk_va": "0x42712c",
+      "verified_stub": true
+    },
+    {
+      "index": 110,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_OpenAudioVB6",
+      "desc_va": "0x4270c4",
+      "thunk_va": "0x4270dc",
+      "verified_stub": true
+    },
+    {
+      "index": 111,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_Quit",
+      "desc_va": "0x427078",
+      "thunk_va": "0x427090",
+      "verified_stub": true
+    },
+    {
+      "index": 112,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_GetErrorVB6",
+      "desc_va": "0x427034",
+      "thunk_va": "0x42704c",
+      "verified_stub": true
+    },
+    {
+      "index": 113,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_QuitVB6",
+      "desc_va": "0x426fec",
+      "thunk_va": "0x427004",
+      "verified_stub": true
+    },
+    {
+      "index": 114,
+      "dll": "SDL2MixerVB.dll",
+      "func": "SDL_InitAudio",
+      "desc_va": "0x426834",
+      "thunk_va": "0x42684c",
+      "verified_stub": true
+    },
+    {
+      "index": 115,
+      "dll": "SDL2MixerVB.dll",
+      "func": "Mix_InitVB6",
+      "desc_va": "0x4267ec",
+      "thunk_va": "0x426804",
+      "verified_stub": true
+    },
+    {
+      "index": 116,
+      "dll": "winmm.dll",
+      "func": "joySetCapture",
+      "desc_va": "0x425ecc",
+      "thunk_va": "0x425ee4",
+      "verified_stub": true
+    },
+    {
+      "index": 117,
+      "dll": "winmm.dll",
+      "func": "joyReleaseCapture",
+      "desc_va": "0x425e84",
+      "thunk_va": "0x425e9c",
+      "verified_stub": true
+    },
+    {
+      "index": 118,
+      "dll": "winmm.dll",
+      "func": "joyGetPosEx",
+      "desc_va": "0x425e38",
+      "thunk_va": "0x425e50",
+      "verified_stub": true
+    },
+    {
+      "index": 119,
+      "dll": "winmm.dll",
+      "func": "midiOutClose",
+      "desc_va": "0x425860",
+      "thunk_va": "0x425878",
+      "verified_stub": true
+    },
+    {
+      "index": 120,
+      "dll": "winmm.dll",
+      "func": "midiOutOpen",
+      "desc_va": "0x425818",
+      "thunk_va": "0x425830",
+      "verified_stub": true
+    },
+    {
+      "index": 121,
+      "dll": "winmm.dll",
+      "func": "midiOutShortMsg",
+      "desc_va": "0x4257d4",
+      "thunk_va": "0x4257ec",
+      "verified_stub": true
+    },
+    {
+      "index": 122,
+      "dll": "winmm.dll",
+      "func": "GdiTransparentBlt",
+      "desc_va": "0x425084",
+      "thunk_va": "0x42509c",
+      "verified_stub": true
+    },
+    {
+      "index": 123,
+      "dll": "winmm.dll",
+      "func": "StretchBlt",
+      "desc_va": "0x425038",
+      "thunk_va": "0x425050",
+      "verified_stub": true
+    },
+    {
+      "index": 124,
+      "dll": "kernel32",
+      "func": "LoadLibraryA",
+      "desc_va": "0x424768",
+      "thunk_va": "0x424780",
+      "verified_stub": true
+    },
+    {
+      "index": 125,
+      "dll": "user32",
+      "func": "SetLayeredWindowAttributes",
+      "desc_va": "0x424720",
+      "thunk_va": "0x424738",
+      "verified_stub": true
+    },
+    {
+      "index": 126,
+      "dll": "user32",
+      "func": "GetWindowLongA",
+      "desc_va": "0x4246cc",
+      "thunk_va": "0x4246e4",
+      "verified_stub": true
+    },
+    {
+      "index": 127,
+      "dll": "user32",
+      "func": "SendMessageW",
+      "desc_va": "0x424684",
+      "thunk_va": "0x42469c",
+      "verified_stub": true
+    },
+    {
+      "index": 128,
+      "dll": "user32",
+      "func": "SendMessageA",
+      "desc_va": "0x42463c",
+      "thunk_va": "0x424654",
+      "verified_stub": true
+    },
+    {
+      "index": 129,
+      "dll": "user32",
+      "func": "SetWindowTextW",
+      "desc_va": "0x4245f4",
+      "thunk_va": "0x42460c",
+      "verified_stub": true
+    },
+    {
+      "index": 130,
+      "dll": "user32",
+      "func": "GetWindowTextW",
+      "desc_va": "0x424590",
+      "thunk_va": "0x4245a8",
+      "verified_stub": true
+    },
+    {
+      "index": 131,
+      "dll": "user32",
+      "func": "DestroyWindow",
+      "desc_va": "0x424548",
+      "thunk_va": "0x424560",
+      "verified_stub": true
+    },
+    {
+      "index": 132,
+      "dll": "user32",
+      "func": "CreateWindowExW",
+      "desc_va": "0x424500",
+      "thunk_va": "0x424518",
+      "verified_stub": true
+    },
+    {
+      "index": 133,
+      "dll": "user32",
+      "func": "DrawMenuBar",
+      "desc_va": "0x4244b8",
+      "thunk_va": "0x4244d0",
+      "verified_stub": true
+    },
+    {
+      "index": 134,
+      "dll": "user32",
+      "func": "GetMenuStringA",
+      "desc_va": "0x424474",
+      "thunk_va": "0x42448c",
+      "verified_stub": true
+    },
+    {
+      "index": 135,
+      "dll": "user32",
+      "func": "AppendMenuA",
+      "desc_va": "0x42442c",
+      "thunk_va": "0x424444",
+      "verified_stub": true
+    },
+    {
+      "index": 136,
+      "dll": "user32",
+      "func": "RemoveMenu",
+      "desc_va": "0x4243c4",
+      "thunk_va": "0x4243dc",
+      "verified_stub": true
+    },
+    {
+      "index": 137,
+      "dll": "user32",
+      "func": "GetSystemMenu",
+      "desc_va": "0x424380",
+      "thunk_va": "0x424398",
+      "verified_stub": true
+    },
+    {
+      "index": 138,
+      "dll": "user32",
+      "func": "KillTimer",
+      "desc_va": "0x424338",
+      "thunk_va": "0x424350",
+      "verified_stub": true
+    },
+    {
+      "index": 139,
+      "dll": "user32",
+      "func": "SetTimer",
+      "desc_va": "0x4242f4",
+      "thunk_va": "0x42430c",
+      "verified_stub": true
+    },
+    {
+      "index": 140,
+      "dll": "user32",
+      "func": "DrawFrameControl",
+      "desc_va": "0x4242b0",
+      "thunk_va": "0x4242c8",
+      "verified_stub": true
+    },
+    {
+      "index": 141,
+      "dll": "user32",
+      "func": "DrawEdge",
+      "desc_va": "0x424264",
+      "thunk_va": "0x42427c",
+      "verified_stub": true
+    },
+    {
+      "index": 142,
+      "dll": "user32",
+      "func": "LoadCursorA",
+      "desc_va": "0x4241f8",
+      "thunk_va": "0x424210",
+      "verified_stub": true
+    },
+    {
+      "index": 143,
+      "dll": "user32",
+      "func": "GetParent",
+      "desc_va": "0x4241b4",
+      "thunk_va": "0x4241cc",
+      "verified_stub": true
+    },
+    {
+      "index": 144,
+      "dll": "user32",
+      "func": "GetClientRect",
+      "desc_va": "0x424170",
+      "thunk_va": "0x424188",
+      "verified_stub": true
+    },
+    {
+      "index": 145,
+      "dll": "user32",
+      "func": "GetWindowRect",
+      "desc_va": "0x424128",
+      "thunk_va": "0x424140",
+      "verified_stub": true
+    },
+    {
+      "index": 146,
+      "dll": "user32",
+      "func": "GetDCEx",
+      "desc_va": "0x4240e0",
+      "thunk_va": "0x4240f8",
+      "verified_stub": true
+    },
+    {
+      "index": 147,
+      "dll": "user32",
+      "func": "GetDesktopWindow",
+      "desc_va": "0x4240a0",
+      "thunk_va": "0x4240b8",
+      "verified_stub": true
+    },
+    {
+      "index": 148,
+      "dll": "user32",
+      "func": "ScreenToClient",
+      "desc_va": "0x424034",
+      "thunk_va": "0x42404c",
+      "verified_stub": true
+    },
+    {
+      "index": 149,
+      "dll": "user32",
+      "func": "WindowFromPoint",
+      "desc_va": "0x423fec",
+      "thunk_va": "0x424004",
+      "verified_stub": true
+    },
+    {
+      "index": 150,
+      "dll": "user32",
+      "func": "ReleaseDC",
+      "desc_va": "0x423fa4",
+      "thunk_va": "0x423fbc",
+      "verified_stub": true
+    },
+    {
+      "index": 151,
+      "dll": "user32",
+      "func": "GetDC",
+      "desc_va": "0x423f60",
+      "thunk_va": "0x423f78",
+      "verified_stub": true
+    },
+    {
+      "index": 152,
+      "dll": "user32",
+      "func": "GetStockObject",
+      "desc_va": "0x423f20",
+      "thunk_va": "0x423f38",
+      "verified_stub": true
+    },
+    {
+      "index": 153,
+      "dll": "user32",
+      "func": "SelectClipRgn",
+      "desc_va": "0x423ed8",
+      "thunk_va": "0x423ef0",
+      "verified_stub": true
+    },
+    {
+      "index": 154,
+      "dll": "user32",
+      "func": "CreateRoundRectRgn",
+      "desc_va": "0x423e84",
+      "thunk_va": "0x423e9c",
+      "verified_stub": true
+    },
+    {
+      "index": 155,
+      "dll": "user32",
+      "func": "CreateRectRgn",
+      "desc_va": "0x423e38",
+      "thunk_va": "0x423e50",
+      "verified_stub": true
+    },
+    {
+      "index": 156,
+      "dll": "user32",
+      "func": "SetBkMode",
+      "desc_va": "0x423df0",
+      "thunk_va": "0x423e08",
+      "verified_stub": true
+    },
+    {
+      "index": 157,
+      "dll": "user32",
+      "func": "GetDeviceCaps",
+      "desc_va": "0x423dac",
+      "thunk_va": "0x423dc4",
+      "verified_stub": true
+    },
+    {
+      "index": 158,
+      "dll": "user32",
+      "func": "CreateFontIndirectA",
+      "desc_va": "0x423d64",
+      "thunk_va": "0x423d7c",
+      "verified_stub": true
+    },
+    {
+      "index": 159,
+      "dll": "user32",
+      "func": "GdiAlphaBlend",
+      "desc_va": "0x423d18",
+      "thunk_va": "0x423d30",
+      "verified_stub": true
+    },
+    {
+      "index": 160,
+      "dll": "user32",
+      "func": "StrokePath",
+      "desc_va": "0x423cb0",
+      "thunk_va": "0x423cc8",
+      "verified_stub": true
+    },
+    {
+      "index": 161,
+      "dll": "user32",
+      "func": "EndPath",
+      "desc_va": "0x423c6c",
+      "thunk_va": "0x423c84",
+      "verified_stub": true
+    },
+    {
+      "index": 162,
+      "dll": "user32",
+      "func": "BeginPath",
+      "desc_va": "0x423c2c",
+      "thunk_va": "0x423c44",
+      "verified_stub": true
+    },
+    {
+      "index": 163,
+      "dll": "user32",
+      "func": "TextOutW",
+      "desc_va": "0x423be8",
+      "thunk_va": "0x423c00",
+      "verified_stub": true
+    },
+    {
+      "index": 164,
+      "dll": "user32",
+      "func": "GetCurrentObject",
+      "desc_va": "0x423ba4",
+      "thunk_va": "0x423bbc",
+      "verified_stub": true
+    },
+    {
+      "index": 165,
+      "dll": "user32",
+      "func": "SetDIBits",
+      "desc_va": "0x423b58",
+      "thunk_va": "0x423b70",
+      "verified_stub": true
+    },
+    {
+      "index": 166,
+      "dll": "user32",
+      "func": "GetDIBits",
+      "desc_va": "0x423b24",
+      "thunk_va": "0x423b3c",
+      "verified_stub": true
+    },
+    {
+      "index": 167,
+      "dll": "oleaut32",
+      "func": "OleTranslateColor",
+      "desc_va": "0x423ae0",
+      "thunk_va": "0x423af8",
+      "verified_stub": true
+    },
+    {
+      "index": 168,
+      "dll": "comdlg32",
+      "func": "ChooseColorA",
+      "desc_va": "0x423a84",
+      "thunk_va": "0x423a9c",
+      "verified_stub": true
+    },
+    {
+      "index": 169,
+      "dll": "comdlg32",
+      "func": "GetOpenFileNameA",
+      "desc_va": "0x423a3c",
+      "thunk_va": "0x423a54",
+      "verified_stub": true
+    },
+    {
+      "index": 170,
+      "dll": "comdlg32",
+      "func": "GetSaveFileNameA",
+      "desc_va": "0x4239f0",
+      "thunk_va": "0x423a08",
+      "verified_stub": true
+    },
+    {
+      "index": 171,
+      "dll": "Shell32",
+      "func": "SHOpenFolderAndSelectItems",
+      "desc_va": "0x423994",
+      "thunk_va": "0x4239ac",
+      "verified_stub": true
+    },
+    {
+      "index": 172,
+      "dll": "Shell32",
+      "func": "ILCreateFromPathA",
+      "desc_va": "0x423934",
+      "thunk_va": "0x42394c",
+      "verified_stub": true
+    },
+    {
+      "index": 173,
+      "dll": "Shell32",
+      "func": "ILFree",
+      "desc_va": "0x42377c",
+      "thunk_va": "0x423794",
+      "verified_stub": true
+    },
+    {
+      "index": 174,
+      "dll": "Shell32",
+      "func": "SetWindowLongA",
+      "desc_va": "0x422c58",
+      "thunk_va": "0x422c70",
+      "verified_stub": true
+    },
+    {
+      "index": 175,
+      "dll": "Shell32",
+      "func": "SetParent",
+      "desc_va": "0x422bf4",
+      "thunk_va": "0x422c0c",
+      "verified_stub": true
+    },
+    {
+      "index": 176,
+      "dll": "Shell32",
+      "func": "MessageBoxW",
+      "desc_va": "0x422bb0",
+      "thunk_va": "0x422bc8",
+      "verified_stub": true
+    },
+    {
+      "index": 177,
+      "dll": "Shell32",
+      "func": "ClientToScreen",
+      "desc_va": "0x422b6c",
+      "thunk_va": "0x422b84",
+      "verified_stub": true
+    },
+    {
+      "index": 178,
+      "dll": "Shell32",
+      "func": "GetCursorPos",
+      "desc_va": "0x422b24",
+      "thunk_va": "0x422b3c",
+      "verified_stub": true
+    },
+    {
+      "index": 179,
+      "dll": "Shell32",
+      "func": "GetAsyncKeyState",
+      "desc_va": "0x422adc",
+      "thunk_va": "0x422af4",
+      "verified_stub": true
+    },
+    {
+      "index": 180,
+      "dll": "Shell32",
+      "func": "GetForegroundWindow",
+      "desc_va": "0x422a90",
+      "thunk_va": "0x422aa8",
+      "verified_stub": true
+    },
+    {
+      "index": 181,
+      "dll": "Shell32",
+      "func": "SetWindowPos",
+      "desc_va": "0x422a5c",
+      "thunk_va": "0x422a74",
+      "verified_stub": true
+    },
+    {
+      "index": 182,
+      "dll": "Shell32",
+      "func": "MessageBoxTimeoutA",
+      "desc_va": "0x422a14",
+      "thunk_va": "0x422a2c",
+      "verified_stub": true
+    },
+    {
+      "index": 183,
+      "dll": "Shell32",
+      "func": "MsgWaitForMultipleObjects",
+      "desc_va": "0x4229c8",
+      "thunk_va": "0x4229e0",
+      "verified_stub": true
+    },
+    {
+      "index": 184,
+      "dll": "Shell32",
+      "func": "EnableWindow",
+      "desc_va": "0x422974",
+      "thunk_va": "0x42298c",
+      "verified_stub": true
+    },
+    {
+      "index": 185,
+      "dll": "imm32.dll",
+      "func": "ImmAssociateContext",
+      "desc_va": "0x422920",
+      "thunk_va": "0x422938",
+      "verified_stub": true
+    },
+    {
+      "index": 186,
+      "dll": "imm32.dll",
+      "func": "GlobalUnlock",
+      "desc_va": "0x4228c4",
+      "thunk_va": "0x4228dc",
+      "verified_stub": true
+    },
+    {
+      "index": 187,
+      "dll": "imm32.dll",
+      "func": "GlobalLock",
+      "desc_va": "0x422860",
+      "thunk_va": "0x422878",
+      "verified_stub": true
+    },
+    {
+      "index": 188,
+      "dll": "imm32.dll",
+      "func": "GlobalAlloc",
+      "desc_va": "0x42281c",
+      "thunk_va": "0x422834",
+      "verified_stub": true
+    },
+    {
+      "index": 189,
+      "dll": "imm32.dll",
+      "func": "GetSystemDefaultLCID",
+      "desc_va": "0x4227d8",
+      "thunk_va": "0x4227f0",
+      "verified_stub": true
+    },
+    {
+      "index": 190,
+      "dll": "imm32.dll",
+      "func": "ExitProcess",
+      "desc_va": "0x422788",
+      "thunk_va": "0x4227a0",
+      "verified_stub": true
+    },
+    {
+      "index": 191,
+      "dll": "imm32.dll",
+      "func": "RtlFillMemory",
+      "desc_va": "0x422744",
+      "thunk_va": "0x42275c",
+      "verified_stub": true
+    },
+    {
+      "index": 192,
+      "dll": "imm32.dll",
+      "func": "RtlMoveMemory",
+      "desc_va": "0x4226fc",
+      "thunk_va": "0x422714",
+      "verified_stub": true
+    },
+    {
+      "index": 193,
+      "dll": "imm32.dll",
+      "func": "Sleep",
+      "desc_va": "0x4226b4",
+      "thunk_va": "0x4226cc",
+      "verified_stub": true
+    },
+    {
+      "index": 194,
+      "dll": "imm32.dll",
+      "func": "WritePrivateProfileStringA",
+      "desc_va": "0x422674",
+      "thunk_va": "0x42268c",
+      "verified_stub": true
+    },
+    {
+      "index": 195,
+      "dll": "imm32.dll",
+      "func": "GetPrivateProfileStringA",
+      "desc_va": "0x422620",
+      "thunk_va": "0x422638",
+      "verified_stub": true
+    },
+    {
+      "index": 196,
+      "dll": "imm32.dll",
+      "func": "RemoveFontMemResourceEx",
+      "desc_va": "0x4225cc",
+      "thunk_va": "0x4225e4",
+      "verified_stub": true
+    },
+    {
+      "index": 197,
+      "dll": "imm32.dll",
+      "func": "AddFontMemResourceEx",
+      "desc_va": "0x42257c",
+      "thunk_va": "0x422594",
+      "verified_stub": true
+    },
+    {
+      "index": 198,
+      "dll": "imm32.dll",
+      "func": "RemoveFontResourceExA",
+      "desc_va": "0x42252c",
+      "thunk_va": "0x422544",
+      "verified_stub": true
+    },
+    {
+      "index": 199,
+      "dll": "ole32.dll",
+      "func": "CreateStreamOnHGlobal",
+      "desc_va": "0x4224e4",
+      "thunk_va": "0x4224fc",
+      "verified_stub": true
+    },
+    {
+      "index": 200,
+      "dll": "oleaut32.dll",
+      "func": "OleLoadPicture",
+      "desc_va": "0x421448",
+      "thunk_va": "0x421460",
+      "verified_stub": true
+    },
+    {
+      "index": 201,
+      "dll": "oleaut32.dll",
+      "func": "AddFontResourceExA",
+      "desc_va": "0x421078",
+      "thunk_va": "0x421090",
+      "verified_stub": true
+    },
+    {
+      "index": 202,
+      "dll": "oleaut32.dll",
+      "func": "IsBadReadPtr",
+      "desc_va": "0x4209ec",
+      "thunk_va": "0x420a04",
+      "verified_stub": true
+    },
+    {
+      "index": 203,
+      "dll": "oleaut32.dll",
+      "func": "HeapDestroy",
+      "desc_va": "0x4209a4",
+      "thunk_va": "0x4209bc",
+      "verified_stub": true
+    },
+    {
+      "index": 204,
+      "dll": "oleaut32.dll",
+      "func": "HeapFree",
+      "desc_va": "0x420960",
+      "thunk_va": "0x420978",
+      "verified_stub": true
+    },
+    {
+      "index": 205,
+      "dll": "oleaut32.dll",
+      "func": "HeapAlloc",
+      "desc_va": "0x42091c",
+      "thunk_va": "0x420934",
+      "verified_stub": true
+    },
+    {
+      "index": 206,
+      "dll": "oleaut32.dll",
+      "func": "HeapCreate",
+      "desc_va": "0x4208c8",
+      "thunk_va": "0x4208e0",
+      "verified_stub": true
+    },
+    {
+      "index": 207,
+      "dll": "advapi32.dll",
+      "func": "RegOpenKeyExA",
+      "desc_va": "0x420674",
+      "thunk_va": "0x42068c",
+      "verified_stub": true
+    },
+    {
+      "index": 208,
+      "dll": "advapi32.dll",
+      "func": "CreateProcessW",
+      "desc_va": "0x420618",
+      "thunk_va": "0x420630",
+      "verified_stub": true
+    },
+    {
+      "index": 209,
+      "dll": "advapi32.dll",
+      "func": "GetDriveTypeA",
+      "desc_va": "0x4205d0",
+      "thunk_va": "0x4205e8",
+      "verified_stub": true
+    },
+    {
+      "index": 210,
+      "dll": "advapi32.dll",
+      "func": "LocalFileTimeToFileTime",
+      "desc_va": "0x420588",
+      "thunk_va": "0x4205a0",
+      "verified_stub": true
+    },
+    {
+      "index": 211,
+      "dll": "advapi32.dll",
+      "func": "SystemTimeToFileTime",
+      "desc_va": "0x420520",
+      "thunk_va": "0x420538",
+      "verified_stub": true
+    },
+    {
+      "index": 212,
+      "dll": "advapi32.dll",
+      "func": "SetFileTime",
+      "desc_va": "0x4204d0",
+      "thunk_va": "0x4204e8",
+      "verified_stub": true
+    },
+    {
+      "index": 213,
+      "dll": "advapi32.dll",
+      "func": "SetFilePointer",
+      "desc_va": "0x42048c",
+      "thunk_va": "0x4204a4",
+      "verified_stub": true
+    },
+    {
+      "index": 214,
+      "dll": "advapi32.dll",
+      "func": "WriteFile",
+      "desc_va": "0x420444",
+      "thunk_va": "0x42045c",
+      "verified_stub": true
+    },
+    {
+      "index": 215,
+      "dll": "advapi32.dll",
+      "func": "ReadFile",
+      "desc_va": "0x420400",
+      "thunk_va": "0x420418",
+      "verified_stub": true
+    },
+    {
+      "index": 216,
+      "dll": "advapi32.dll",
+      "func": "CloseHandle",
+      "desc_va": "0x4203bc",
+      "thunk_va": "0x4203d4",
+      "verified_stub": true
+    },
+    {
+      "index": 217,
+      "dll": "advapi32.dll",
+      "func": "GetFileSize",
+      "desc_va": "0x420364",
+      "thunk_va": "0x42037c",
+      "verified_stub": true
+    },
+    {
+      "index": 218,
+      "dll": "advapi32.dll",
+      "func": "CreateFileA",
+      "desc_va": "0x420320",
+      "thunk_va": "0x420338",
+      "verified_stub": true
+    },
+    {
+      "index": 219,
+      "dll": "advapi32.dll",
+      "func": "CreateFileMappingA",
+      "desc_va": "0x4202dc",
+      "thunk_va": "0x4202f4",
+      "verified_stub": true
+    },
+    {
+      "index": 220,
+      "dll": "advapi32.dll",
+      "func": "UnmapViewOfFile",
+      "desc_va": "0x420290",
+      "thunk_va": "0x4202a8",
+      "verified_stub": true
+    },
+    {
+      "index": 221,
+      "dll": "advapi32.dll",
+      "func": "MapViewOfFile",
+      "desc_va": "0x420248",
+      "thunk_va": "0x420260",
+      "verified_stub": true
+    },
+    {
+      "index": 222,
+      "dll": "advapi32.dll",
+      "func": "VirtualProtect",
+      "desc_va": "0x420200",
+      "thunk_va": "0x420218",
+      "verified_stub": true
+    },
+    {
+      "index": 223,
+      "dll": "advapi32.dll",
+      "func": "LocalFree",
+      "desc_va": "0x41fb50",
+      "thunk_va": "0x41fb68",
+      "verified_stub": true
+    },
+    {
+      "index": 224,
+      "dll": "advapi32.dll",
+      "func": "LocalAlloc",
+      "desc_va": "0x41fb0c",
+      "thunk_va": "0x41fb24",
+      "verified_stub": true
+    },
+    {
+      "index": 225,
+      "dll": "advapi32.dll",
+      "func": "GetModuleHandleA",
+      "desc_va": "0x41fac8",
+      "thunk_va": "0x41fae0",
+      "verified_stub": true
+    },
+    {
+      "index": 226,
+      "dll": "advapi32.dll",
+      "func": "MultiByteToWideChar",
+      "desc_va": "0x41ec78",
+      "thunk_va": "0x41ec90",
+      "verified_stub": true
+    },
+    {
+      "index": 227,
+      "dll": "advapi32.dll",
+      "func": "WideCharToMultiByte",
+      "desc_va": "0x41ec2c",
+      "thunk_va": "0x41ec44",
+      "verified_stub": true
+    }
+  ]
+}

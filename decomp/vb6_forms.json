@@ -1,0 +1,440 @@
+{
+  "count": 23,
+  "gui_vas": [
+    "0x410cd8",
+    "0x410dc8",
+    "0x410e18",
+    "0x410be8",
+    "0x410d78",
+    "0x410b98",
+    "0x410d28",
+    "0x410c38",
+    "0x4110e8",
+    "0x4111d8",
+    "0x411048",
+    "0x410c88",
+    "0x410f08",
+    "0x410eb8",
+    "0x410fa8",
+    "0x411188",
+    "0x411098",
+    "0x410f58",
+    "0x410af8",
+    "0x410ff8",
+    "0x411138",
+    "0x410e68",
+    "0x410b48"
+  ],
+  "raw_bytes": 51857,
+  "forms": [
+    {
+      "slot": 0,
+      "gui_index": 6,
+      "gui_va": "0x410cd8",
+      "raw_size_hint": [
+        18267,
+        48861
+      ]
+    },
+    {
+      "slot": 1,
+      "gui_index": 9,
+      "gui_va": "0x410dc8",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 2,
+      "gui_index": 10,
+      "gui_va": "0x410e18",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 3,
+      "gui_index": 3,
+      "gui_va": "0x410be8",
+      "raw_size_hint": [
+        56086,
+        10176
+      ]
+    },
+    {
+      "slot": 4,
+      "gui_index": 8,
+      "gui_va": "0x410d78",
+      "raw_size_hint": [
+        5692,
+        60627
+      ]
+    },
+    {
+      "slot": 5,
+      "gui_index": 2,
+      "gui_va": "0x410b98",
+      "raw_size_hint": [
+        61052,
+        16531
+      ]
+    },
+    {
+      "slot": 6,
+      "gui_index": 7,
+      "gui_va": "0x410d28",
+      "raw_size_hint": [
+        15665,
+        47813
+      ]
+    },
+    {
+      "slot": 7,
+      "gui_index": 4,
+      "gui_va": "0x410c38",
+      "raw_size_hint": [
+        57997,
+        53810
+      ]
+    },
+    {
+      "slot": 8,
+      "gui_index": 19,
+      "gui_va": "0x4110e8",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 9,
+      "gui_index": 22,
+      "gui_va": "0x4111d8",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 10,
+      "gui_index": 17,
+      "gui_va": "0x411048",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 11,
+      "gui_index": 5,
+      "gui_va": "0x410c88",
+      "raw_size_hint": [
+        49197,
+        27087
+      ]
+    },
+    {
+      "slot": 12,
+      "gui_index": 13,
+      "gui_va": "0x410f08",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 13,
+      "gui_index": 12,
+      "gui_va": "0x410eb8",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 14,
+      "gui_index": 15,
+      "gui_va": "0x410fa8",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 15,
+      "gui_index": 21,
+      "gui_va": "0x411188",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 16,
+      "gui_index": 18,
+      "gui_va": "0x411098",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 17,
+      "gui_index": 14,
+      "gui_va": "0x410f58",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 18,
+      "gui_index": 0,
+      "gui_va": "0x410af8",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 19,
+      "gui_index": 16,
+      "gui_va": "0x410ff8",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 20,
+      "gui_index": 20,
+      "gui_va": "0x411138",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 21,
+      "gui_index": 11,
+      "gui_va": "0x410e68",
+      "raw_size_hint": [
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 22,
+      "gui_index": 1,
+      "gui_va": "0x410b48",
+      "raw_size_hint": [
+        3302,
+        1803
+      ]
+    }
+  ],
+  "sample_tokens": [
+    "Tahoma",
+    "ubA",
+    "Verdana",
+    "Level Window",
+    "Tahoma",
+    "Tahoma",
+    "Tahoma",
+    "VerdanaA",
+    "Arial",
+    "JsA",
+    "uuWz",
+    "Tahoma",
+    "Tahoma",
+    "Tahoma0",
+    "TahomaF",
+    "Tahoma",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "Debugger",
+    "Tahoma",
+    "WG ",
+    "WG ",
+    "System0",
+    "WG ",
+    "WG ",
+    "kOf",
+    "Tahoma",
+    "WG ",
+    "WG ",
+    "WG ",
+    "Variables",
+    "Tahoma",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "Layer",
+    "Tahoma",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "Script Editor",
+    "Tahoma",
+    "Courier New0",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "oMR",
+    "fkJ",
+    "TahomaF",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "Shift Up",
+    "Shift Down",
+    "Delete",
+    "Insert",
+    "Dupe",
+    "Export",
+    "Import",
+    "TahomaF",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "System0",
+    "K3F",
+    "Events",
+    "Tahoma",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "tve",
+    "r40b",
+    "Super Mario Bros",
+    "X by 38A ",
+    "Version 1",
+    "TahomaA",
+    "TahomaD",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG ",
+    "WG "
+  ]
+}

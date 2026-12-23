@@ -1,0 +1,11 @@
+gfxwidth=70
+gfxheight=138
+width=70
+height=122
+health=30
+shelldmg=3
+blockhitdmg=3
+speed=2
+nohammer=1
+noleaf=1
+turboweak=1

@@ -1,0 +1,7 @@
+health=40
+fireballdmg=2
+hammerdmg=7
+explosiondmg=7
+blockhitdmg=5
+noiceball=1
+noyoshi=1

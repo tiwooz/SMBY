@@ -1,0 +1,5 @@
+health=30
+hammerdmg=5
+shelldmg=5
+explosiondmg=5
+blockhitdmg=5

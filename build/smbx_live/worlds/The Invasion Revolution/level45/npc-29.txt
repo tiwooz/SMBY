@@ -1,0 +1,10 @@
+width=32
+height=32
+gfxwidth=32
+gfxheight=32
+grabside=1
+nohurt=1
+noiceball=1
+nofireball=1
+nohammer=1
+noleaf=1

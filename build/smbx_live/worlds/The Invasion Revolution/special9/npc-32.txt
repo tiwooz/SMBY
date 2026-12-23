@@ -1,0 +1,4 @@
+gfxoffsety=0
+framestyle=1
+framespeed=7
+frames=8

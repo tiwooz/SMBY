@@ -1,0 +1,3 @@
+smby_config_and_quirks 46 0.00191978
+smby_phase2_subsystems 46 0.0163826
+---

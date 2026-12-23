@@ -1,0 +1,418 @@
+{
+  "source": "decomp\\entry5_forms_raw.bin",
+  "size_bytes": 51953,
+  "titles": [
+    {
+      "offset": 5929,
+      "text": "Script Editor"
+    },
+    {
+      "offset": 16110,
+      "text": "Super Mario Bros. X by 38A - Version 1.4.5"
+    },
+    {
+      "offset": 24478,
+      "text": "Super Mario Bros. X - MarioShop - Version 1.0"
+    },
+    {
+      "offset": 30078,
+      "text": "Color &Replace"
+    },
+    {
+      "offset": 30495,
+      "text": "Super Mario Bros. X by 38A - Level Editor - Version 1.4.5"
+    },
+    {
+      "offset": 37536,
+      "text": "Editor Settings"
+    }
+  ],
+  "menus": [
+    {
+      "offset": 4144,
+      "text": "&:O"
+    },
+    {
+      "offset": 16706,
+      "text": "&/"
+    },
+    {
+      "offset": 28241,
+      "text": "&File"
+    },
+    {
+      "offset": 28272,
+      "text": "&New"
+    },
+    {
+      "offset": 28300,
+      "text": "&Open..."
+    },
+    {
+      "offset": 28332,
+      "text": "&Reopen"
+    },
+    {
+      "offset": 28481,
+      "text": "&Save"
+    },
+    {
+      "offset": 28547,
+      "text": "&Close"
+    },
+    {
+      "offset": 28632,
+      "text": "&Exit"
+    },
+    {
+      "offset": 28663,
+      "text": "&Edit"
+    },
+    {
+      "offset": 28694,
+      "text": "&Normal Edit Mode"
+    },
+    {
+      "offset": 28737,
+      "text": "&Alpha Edit Mode"
+    },
+    {
+      "offset": 29239,
+      "text": "&Selection"
+    },
+    {
+      "offset": 29333,
+      "text": "&Copy"
+    },
+    {
+      "offset": 29362,
+      "text": "&Paste"
+    },
+    {
+      "offset": 29392,
+      "text": "&Batch Paste"
+    },
+    {
+      "offset": 29453,
+      "text": "&Mirror Horizontally"
+    },
+    {
+      "offset": 29498,
+      "text": "&Flip Vertically"
+    },
+    {
+      "offset": 29539,
+      "text": "&Resize"
+    },
+    {
+      "offset": 29636,
+      "text": "&Image"
+    },
+    {
+      "offset": 29812,
+      "text": "&Export Alpha Channel..."
+    },
+    {
+      "offset": 29885,
+      "text": "&Brightness"
+    },
+    {
+      "offset": 29921,
+      "text": "&Saturation"
+    },
+    {
+      "offset": 29957,
+      "text": "&Contrast"
+    },
+    {
+      "offset": 30025,
+      "text": "&Hue"
+    },
+    {
+      "offset": 30117,
+      "text": "&Invert"
+    },
+    {
+      "offset": 30149,
+      "text": "&Desaturate"
+    },
+    {
+      "offset": 30299,
+      "text": "&Filter"
+    },
+    {
+      "offset": 30332,
+      "text": "&Blur"
+    },
+    {
+      "offset": 30361,
+      "text": "&Emboss"
+    },
+    {
+      "offset": 35056,
+      "text": "&Convert Old Maps"
+    },
+    {
+      "offset": 35098,
+      "text": "&Export Image"
+    },
+    {
+      "offset": 35200,
+      "text": "&Mode"
+    },
+    {
+      "offset": 35236,
+      "text": "&Level Editor"
+    },
+    {
+      "offset": 35283,
+      "text": "&World Editor"
+    },
+    {
+      "offset": 35362,
+      "text": "&MarioShop"
+    },
+    {
+      "offset": 35402,
+      "text": "&Tileset Editor"
+    },
+    {
+      "offset": 35447,
+      "text": "&Autotile Editor"
+    },
+    {
+      "offset": 35491,
+      "text": "&Test Level"
+    },
+    {
+      "offset": 35534,
+      "text": "Test Level &1up"
+    },
+    {
+      "offset": 35582,
+      "text": "Test Level &2up"
+    },
+    {
+      "offset": 35630,
+      "text": "Test Level &Battle Game"
+    },
+    {
+      "offset": 35719,
+      "text": "&Test Settings"
+    },
+    {
+      "offset": 35766,
+      "text": "&Reset Game"
+    },
+    {
+      "offset": 35843,
+      "text": "&Open Game Directory"
+    },
+    {
+      "offset": 35893,
+      "text": "&View"
+    },
+    {
+      "offset": 35931,
+      "text": "&Layers"
+    },
+    {
+      "offset": 35972,
+      "text": "&Events"
+    },
+    {
+      "offset": 36013,
+      "text": "&Variables"
+    },
+    {
+      "offset": 36057,
+      "text": "&Scripts"
+    },
+    {
+      "offset": 36099,
+      "text": "Data&base"
+    },
+    {
+      "offset": 36136,
+      "text": "Objects"
+    },
+    {
+      "offset": 36169,
+      "text": "Sounds"
+    },
+    {
+      "offset": 36230,
+      "text": "Musics"
+    },
+    {
+      "offset": 36264,
+      "text": "Players"
+    },
+    {
+      "offset": 36337,
+      "text": "&Debugger"
+    },
+    {
+      "offset": 36377,
+      "text": "&Online"
+    },
+    {
+      "offset": 36414,
+      "text": "&Client"
+    },
+    {
+      "offset": 36449,
+      "text": "&Help"
+    },
+    {
+      "offset": 36487,
+      "text": "&Editor Help"
+    },
+    {
+      "offset": 36533,
+      "text": "&Gameplay Manual"
+    },
+    {
+      "offset": 36583,
+      "text": "&Scripting Help"
+    },
+    {
+      "offset": 40229,
+      "text": "&g"
+    },
+    {
+      "offset": 40922,
+      "text": "&~p"
+    },
+    {
+      "offset": 41305,
+      "text": "&i."
+    },
+    {
+      "offset": 42433,
+      "text": "&m"
+    },
+    {
+      "offset": 44506,
+      "text": "&u"
+    },
+    {
+      "offset": 44664,
+      "text": "&C"
+    },
+    {
+      "offset": 44772,
+      "text": "&j"
+    },
+    {
+      "offset": 46758,
+      "text": "&q"
+    },
+    {
+      "offset": 47097,
+      "text": "&`"
+    },
+    {
+      "offset": 47302,
+      "text": "&b"
+    },
+    {
+      "offset": 50020,
+      "text": "&J"
+    }
+  ],
+  "form_anchors_count": 0,
+  "forms": [],
+  "controls_count": 0,
+  "controls_sample": [],
+  "embedded_assets": [
+    {
+      "type": "GIF89a",
+      "offset": 37760
+    }
+  ],
+  "utf16_strings_count": 262,
+  "utf16_strings_sample": [
+    "B$;",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "B-;",
+    "_extentx",
+    "_extenty",
+    "Delete",
+    "_extentx",
+    "_extenty",
+    "Add",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "Add",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "Delete",
+    "_extentx",
+    "_extenty",
+    "Script List",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "Add",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "a11",
+    "_extentx",
+    "_extenty",
+    "Delete",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "a12",
+    "a14",
+    "a17",
+    "Name",
+    "_extentx",
+    "_extenty",
+    "Category",
+    "_extentx",
+    "_extenty",
+    "Group",
+    "_extentx",
+    "_extenty",
+    "_extentx",
+    "_extenty",
+    "C-;",
+    "_extentx",
+    "_extenty",
+    "C-;",
+    "_extentx",
+    "_extenty",
+    "&'.",
+    "_extentx",
+    "_extenty",
+    "Quit"
+  ],
+  "unique_ascii_count": 1385
+}

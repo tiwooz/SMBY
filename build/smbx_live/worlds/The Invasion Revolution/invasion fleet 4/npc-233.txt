@@ -1,0 +1,14 @@
+gfxwidth=48
+gfxheight=48
+width=48
+height=48
+health=50
+fireballdmg=4
+hammerdmg=5
+shelldmg=5
+sworddmg=4
+iceballdmg=4
+explosiondmg=10
+blockhitdmg=5
+frozentime=0
+noiceball=1

@@ -1,0 +1,1932 @@
+========================================
+// Function stub_474614 @ 0x474614 (size=81)
+
+void stub_474614(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  undefined1 *puStack_c;
+  undefined *puStack_8;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+  uStack_18 = 0;
+  puStack_c = &stack0xffffffd8;
+  puStack_8 = &UNK_004014c0;
+  func_0x0040c176();
+  stub_477160(&uStack_18);
+  func_0x0040c170();
+  return;
+}
+
+
+========================================
+// Function stub_47470a @ 0x47470a (size=56)
+
+/* WARNING: Possible PIC construction at 0x00474725: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0047472a) */
+/* WARNING: Removing unreachable block (ram,0x00476b38) */
+/* WARNING: Removing unreachable block (ram,0x00474ffc) */
+/* WARNING: Removing unreachable block (ram,0x00474c94) */
+
+void stub_47470a(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+                    /* WARNING: Could not recover jumptable at 0x0040c020. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __vbaChkstk();
+  return;
+}
+
+
+========================================
+// Function stub_4747c1 @ 0x4747c1 (size=586)
+
+/* WARNING (jumptable): Unable to track spacebase fully for stack */
+/* WARNING: Possible PIC construction at 0x004747dc: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0047616d: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475284: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475299: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00474777: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a76: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475722: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475734: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0047499f: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749b7: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749cf: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749e7: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749ff: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476793: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0047661b: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004757a4: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004750fd: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475168: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004762db: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476e9f: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004765af: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476467: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476113: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004766d3: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476d79: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476d8b: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475910: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a19: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a35: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475955: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00474a9a: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476e28: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a98: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x00476e2d) */
+/* WARNING: Removing unreachable block (ram,0x0047523e) */
+/* WARNING: Removing unreachable block (ram,0x00474a9f) */
+/* WARNING: Removing unreachable block (ram,0x00475c42) */
+/* WARNING: Removing unreachable block (ram,0x00475c4e) */
+/* WARNING: Removing unreachable block (ram,0x00476833) */
+/* WARNING: Removing unreachable block (ram,0x0047595a) */
+/* WARNING: Removing unreachable block (ram,0x00475970) */
+/* WARNING: Removing unreachable block (ram,0x00476227) */
+/* WARNING: Removing unreachable block (ram,0x00476230) */
+/* WARNING: Removing unreachable block (ram,0x00474a83) */
+/* WARNING: Removing unreachable block (ram,0x00475a3a) */
+/* WARNING: Removing unreachable block (ram,0x00475a1e) */
+/* WARNING: Removing unreachable block (ram,0x00475915) */
+/* WARNING: Removing unreachable block (ram,0x00476d90) */
+/* WARNING: Removing unreachable block (ram,0x00476d7e) */
+/* WARNING: Removing unreachable block (ram,0x004766d8) */
+/* WARNING: Removing unreachable block (ram,0x00476118) */
+/* WARNING: Removing unreachable block (ram,0x00476867) */
+/* WARNING: Removing unreachable block (ram,0x0047646c) */
+/* WARNING: Removing unreachable block (ram,0x004760f8) */
+/* WARNING: Removing unreachable block (ram,0x004765b4) */
+/* WARNING: Removing unreachable block (ram,0x00475b68) */
+/* WARNING: Removing unreachable block (ram,0x00476ea4) */
+/* WARNING: Removing unreachable block (ram,0x004762e0) */
+/* WARNING: Removing unreachable block (ram,0x0047516d) */
+/* WARNING: Removing unreachable block (ram,0x00475102) */
+/* WARNING: Removing unreachable block (ram,0x00475119) */
+/* WARNING: Removing unreachable block (ram,0x004757a9) */
+/* WARNING: Removing unreachable block (ram,0x00475d9d) */
+/* WARNING: Removing unreachable block (ram,0x004755c8) */
+/* WARNING: Removing unreachable block (ram,0x00476620) */
+/* WARNING: Removing unreachable block (ram,0x00476a46) */
+/* WARNING: Removing unreachable block (ram,0x00476a4c) */
+/* WARNING: Removing unreachable block (ram,0x00476000) */
+/* WARNING: Removing unreachable block (ram,0x00476798) */
+/* WARNING: Removing unreachable block (ram,0x0047548d) */
+/* WARNING: Removing unreachable block (ram,0x00475ab4) */
+/* WARNING: Removing unreachable block (ram,0x00475ac2) */
+/* WARNING: Removing unreachable block (ram,0x00475ac8) */
+/* WARNING: Removing unreachable block (ram,0x00476e77) */
+/* WARNING: Removing unreachable block (ram,0x00474a04) */
+/* WARNING: Removing unreachable block (ram,0x004749ec) */
+/* WARNING: Removing unreachable block (ram,0x004749d4) */
+/* WARNING: Removing unreachable block (ram,0x004749bc) */
+/* WARNING: Removing unreachable block (ram,0x004749a4) */
+/* WARNING: Removing unreachable block (ram,0x00475739) */
+/* WARNING: Removing unreachable block (ram,0x00475727) */
+/* WARNING: Removing unreachable block (ram,0x00475a7b) */
+/* WARNING: Removing unreachable block (ram,0x0047477c) */
+/* WARNING: Removing unreachable block (ram,0x00474792) */
+/* WARNING: Removing unreachable block (ram,0x004768b5) */
+/* WARNING: Removing unreachable block (ram,0x0047529e) */
+/* WARNING: Removing unreachable block (ram,0x00475289) */
+/* WARNING: Removing unreachable block (ram,0x00476172) */
+/* WARNING: Removing unreachable block (ram,0x0047524d) */
+/* WARNING: Removing unreachable block (ram,0x00475268) */
+/* WARNING: Removing unreachable block (ram,0x004747e1) */
+/* WARNING: Removing unreachable block (ram,0x004748b3) */
+/* WARNING: Removing unreachable block (ram,0x004748bf) */
+/* WARNING: Removing unreachable block (ram,0x004748c5) */
+/* WARNING: Removing unreachable block (ram,0x00476a8d) */
+/* WARNING: Removing unreachable block (ram,0x004760bd) */
+/* WARNING: Removing unreachable block (ram,0x0047639c) */
+/* WARNING: Removing unreachable block (ram,0x004763a2) */
+/* WARNING: Removing unreachable block (ram,0x00476dd1) */
+/* WARNING: Removing unreachable block (ram,0x0047612a) */
+/* WARNING: Removing unreachable block (ram,0x00476136) */
+/* WARNING: Removing unreachable block (ram,0x00474eb9) */
+/* WARNING: Removing unreachable block (ram,0x0047665c) */
+/* WARNING: Removing unreachable block (ram,0x00475e10) */
+/* WARNING: Removing unreachable block (ram,0x00475093) */
+/* WARNING: Removing unreachable block (ram,0x0047509f) */
+/* WARNING: Removing unreachable block (ram,0x00474b91) */
+/* WARNING: Removing unreachable block (ram,0x00474ba1) */
+/* WARNING: Removing unreachable block (ram,0x004759cb) */
+/* WARNING: Removing unreachable block (ram,0x004765d9) */
+/* WARNING: Removing unreachable block (ram,0x004765ef) */
+/* WARNING: Removing unreachable block (ram,0x00476b6b) */
+/* WARNING: Removing unreachable block (ram,0x004766e3) */
+/* WARNING: Removing unreachable block (ram,0x00476b78) */
+/* WARNING: Removing unreachable block (ram,0x00474ba7) */
+/* WARNING: Removing unreachable block (ram,0x004754cd) */
+/* WARNING: Removing unreachable block (ram,0x004755d9) */
+/* WARNING: Removing unreachable block (ram,0x00476668) */
+/* WARNING: Removing unreachable block (ram,0x00475bad) */
+/* WARNING: Removing unreachable block (ram,0x0047666e) */
+/* WARNING: Removing unreachable block (ram,0x00476524) */
+/* WARNING: Removing unreachable block (ram,0x00474dd9) */
+/* WARNING: Removing unreachable block (ram,0x00474ddf) */
+/* WARNING: Removing unreachable block (ram,0x00476b29) */
+/* WARNING: Removing unreachable block (ram,0x00476b32) */
+/* WARNING: Removing unreachable block (ram,0x00475e15) */
+/* WARNING: Removing unreachable block (ram,0x00476e47) */
+/* WARNING: Removing unreachable block (ram,0x00474753) */
+/* WARNING: Removing unreachable block (ram,0x00474759) */
+/* WARNING: Removing unreachable block (ram,0x00474d18) */
+/* WARNING: Removing unreachable block (ram,0x00474d23) */
+/* WARNING: Removing unreachable block (ram,0x00474a6e) */
+/* WARNING: Removing unreachable block (ram,0x00474db0) */
+/* WARNING: Removing unreachable block (ram,0x00474db6) */
+/* WARNING: Removing unreachable block (ram,0x0047663e) */
+/* WARNING: Removing unreachable block (ram,0x00474dbc) */
+/* WARNING: Removing unreachable block (ram,0x00474dc4) */
+/* WARNING: Removing unreachable block (ram,0x00476db7) */
+/* WARNING: Removing unreachable block (ram,0x00476a52) */
+/* WARNING: Removing unreachable block (ram,0x00476a62) */
+/* WARNING: Removing unreachable block (ram,0x00475d3d) */
+/* WARNING: Removing unreachable block (ram,0x00475d46) */
+/* WARNING: Removing unreachable block (ram,0x00475f12) */
+/* WARNING: Removing unreachable block (ram,0x00475d4c) */
+/* WARNING: Removing unreachable block (ram,0x00476a68) */
+/* WARNING: Removing unreachable block (ram,0x00474798) */
+/* WARNING: Removing unreachable block (ram,0x004747bb) */
+/* WARNING: Removing unreachable block (ram,0x0047603f) */
+/* WARNING: Removing unreachable block (ram,0x004758bc) */
+/* WARNING: Removing unreachable block (ram,0x00475ef0) */
+/* WARNING: Removing unreachable block (ram,0x00475ef6) */
+/* WARNING: Removing unreachable block (ram,0x004754e9) */
+/* WARNING: Removing unreachable block (ram,0x00476ad5) */
+/* WARNING: Removing unreachable block (ram,0x00476af2) */
+/* WARNING: Removing unreachable block (ram,0x00476b0c) */
+/* WARNING: Removing unreachable block (ram,0x004763c3) */
+/* WARNING: Removing unreachable block (ram,0x00476b12) */
+/* WARNING: Removing unreachable block (ram,0x00474ff2) */
+/* WARNING: Removing unreachable block (ram,0x00476e0b) */
+/* WARNING: Removing unreachable block (ram,0x00476b18) */
+/* WARNING: Removing unreachable block (ram,0x00475c54) */
+/* WARNING: Removing unreachable block (ram,0x00474dcf) */
+/* WARNING: Removing unreachable block (ram,0x00475c5a) */
+/* WARNING: Removing unreachable block (ram,0x00476cbc) */
+/* WARNING: Removing unreachable block (ram,0x00475f8d) */
+/* WARNING: Removing unreachable block (ram,0x00475f93) */
+/* WARNING: Removing unreachable block (ram,0x00476dae) */
+/* WARNING: Removing unreachable block (ram,0x00475c60) */
+/* WARNING: Removing unreachable block (ram,0x004767aa) */
+/* WARNING: Removing unreachable block (ram,0x004757fe) */
+/* WARNING: Removing unreachable block (ram,0x0047580d) */
+/* WARNING: Removing unreachable block (ram,0x00475818) */
+/* WARNING: Removing unreachable block (ram,0x004759a8) */
+/* WARNING: Removing unreachable block (ram,0x004767b6) */
+/* WARNING: Removing unreachable block (ram,0x00475cc1) */
+/* WARNING: Removing unreachable block (ram,0x004767bc) */
+/* WARNING: Removing unreachable block (ram,0x004767c2) */
+/* WARNING: Removing unreachable block (ram,0x004757bb) */
+/* WARNING: Removing unreachable block (ram,0x004767c8) */
+/* WARNING: Removing unreachable block (ram,0x004767db) */
+/* WARNING: Removing unreachable block (ram,0x00474f02) */
+/* WARNING: Removing unreachable block (ram,0x00475300) */
+/* WARNING: Removing unreachable block (ram,0x00474d57) */
+/* WARNING: Removing unreachable block (ram,0x00474d6a) */
+/* WARNING: Removing unreachable block (ram,0x0047656b) */
+/* WARNING: Removing unreachable block (ram,0x00474e02) */
+/* WARNING: Removing unreachable block (ram,0x00474e0e) */
+/* WARNING: Removing unreachable block (ram,0x0047501c) */
+/* WARNING: Removing unreachable block (ram,0x00474e14) */
+/* WARNING: Removing unreachable block (ram,0x0047533b) */
+/* WARNING: Removing unreachable block (ram,0x00475341) */
+/* WARNING: Removing unreachable block (ram,0x00476a32) */
+/* WARNING: Removing unreachable block (ram,0x00475e7b) */
+/* WARNING: Removing unreachable block (ram,0x00475e81) */
+/* WARNING: Removing unreachable block (ram,0x00474e33) */
+/* WARNING: Removing unreachable block (ram,0x00475936) */
+/* WARNING: Removing unreachable block (ram,0x00475949) */
+/* WARNING: Removing unreachable block (ram,0x00476573) */
+/* WARNING: Removing unreachable block (ram,0x00476583) */
+/* WARNING: Removing unreachable block (ram,0x00474bb9) */
+/* WARNING: Removing unreachable block (ram,0x00475e87) */
+/* WARNING: Removing unreachable block (ram,0x00475416) */
+/* WARNING: Removing unreachable block (ram,0x0047541c) */
+/* WARNING: Removing unreachable block (ram,0x0047692a) */
+/* WARNING: Removing unreachable block (ram,0x004746fe) */
+/* WARNING: Removing unreachable block (ram,0x00474704) */
+/* WARNING: Removing unreachable block (ram,0x0047470a) */
+/* WARNING: Removing unreachable block (ram,0x00475422) */
+/* WARNING: Removing unreachable block (ram,0x00475428) */
+/* WARNING: Removing unreachable block (ram,0x00476a7a) */
+/* WARNING: Removing unreachable block (ram,0x00476a87) */
+/* WARNING: Removing unreachable block (ram,0x0047542e) */
+/* WARNING: Removing unreachable block (ram,0x00475434) */
+/* WARNING: Removing unreachable block (ram,0x004761fb) */
+/* WARNING: Removing unreachable block (ram,0x004760a5) */
+/* WARNING: Removing unreachable block (ram,0x00474f43) */
+/* WARNING: Removing unreachable block (ram,0x00474f49) */
+/* WARNING: Removing unreachable block (ram,0x00474f4f) */
+/* WARNING: Removing unreachable block (ram,0x0047543a) */
+/* WARNING: Removing unreachable block (ram,0x00475470) */
+/* WARNING: Removing unreachable block (ram,0x004763ea) */
+/* WARNING: Removing unreachable block (ram,0x00476403) */
+/* WARNING: Removing unreachable block (ram,0x00475195) */
+/* WARNING: Removing unreachable block (ram,0x004756e2) */
+/* WARNING: Removing unreachable block (ram,0x00475718) */
+/* WARNING: Removing unreachable block (ram,0x004747f3) */
+/* WARNING: Removing unreachable block (ram,0x0047480a) */
+/* WARNING: Removing unreachable block (ram,0x00474c6e) */
+/* WARNING: Removing unreachable block (ram,0x00475fe1) */
+/* WARNING: Removing unreachable block (ram,0x00475b07) */
+/* WARNING: Removing unreachable block (ram,0x00475fe7) */
+/* WARNING: Removing unreachable block (ram,0x00475fed) */
+/* WARNING: Removing unreachable block (ram,0x004750a5) */
+/* WARNING: Removing unreachable block (ram,0x00476444) */
+/* WARNING: Removing unreachable block (ram,0x00474f79) */
+/* WARNING: Removing unreachable block (ram,0x00474f7f) */
+/* WARNING: Removing unreachable block (ram,0x00475fa3) */
+/* WARNING: Removing unreachable block (ram,0x004751a5) */
+/* WARNING: Removing unreachable block (ram,0x00474f85) */
+/* WARNING: Removing unreachable block (ram,0x00476425) */
+/* WARNING: Removing unreachable block (ram,0x00474f9e) */
+/* WARNING: Removing unreachable block (ram,0x00474fa4) */
+/* WARNING: Removing unreachable block (ram,0x00474faa) */
+/* WARNING: Removing unreachable block (ram,0x00475b29) */
+/* WARNING: Removing unreachable block (ram,0x004755de) */
+/* WARNING: Removing unreachable block (ram,0x00476a96) */
+/* WARNING: Removing unreachable block (ram,0x00476aab) */
+/* WARNING: Removing unreachable block (ram,0x00476ab1) */
+/* WARNING: Removing unreachable block (ram,0x00476ac5) */
+/* WARNING: Removing unreachable block (ram,0x00476acb) */
+/* WARNING: Removing unreachable block (ram,0x00474fb0) */
+/* WARNING: Removing unreachable block (ram,0x00474fc9) */
+/* WARNING: Removing unreachable block (ram,0x00476992) */
+/* WARNING: Removing unreachable block (ram,0x00474b4d) */
+/* WARNING: Removing unreachable block (ram,0x00476a17) */
+/* WARNING: Removing unreachable block (ram,0x00476b7e) */
+/* WARNING: Removing unreachable block (ram,0x00476b9e) */
+/* WARNING: Removing unreachable block (ram,0x00474e62) */
+/* WARNING: Removing unreachable block (ram,0x00474fcf) */
+/* WARNING: Removing unreachable block (ram,0x00474b61) */
+/* WARNING: Removing unreachable block (ram,0x00474b67) */
+/* WARNING: Removing unreachable block (ram,0x00474b6d) */
+/* WARNING: Removing unreachable block (ram,0x004759e6) */
+/* WARNING: Removing unreachable block (ram,0x004759ec) */
+/* WARNING: Removing unreachable block (ram,0x004752a9) */
+/* WARNING: Removing unreachable block (ram,0x00474c4b) */
+/* WARNING: Removing unreachable block (ram,0x00476b4f) */
+/* WARNING: Removing unreachable block (ram,0x00476b5c) */
+/* WARNING: Removing unreachable block (ram,0x00475ee0) */
+/* WARNING: Removing unreachable block (ram,0x00475eea) */
+/* WARNING: Removing unreachable block (ram,0x00475375) */
+/* WARNING: Removing unreachable block (ram,0x00474c68) */
+/* WARNING: Removing unreachable block (ram,0x00476846) */
+/* WARNING: Removing unreachable block (ram,0x00476941) */
+/* WARNING: Removing unreachable block (ram,0x00476956) */
+/* WARNING: Removing unreachable block (ram,0x00476932) */
+/* WARNING: Removing unreachable block (ram,0x0047693b) */
+/* WARNING: Removing unreachable block (ram,0x00476184) */
+/* WARNING: Removing unreachable block (ram,0x0047695c) */
+/* WARNING: Removing unreachable block (ram,0x0047696c) */
+/* WARNING: Removing unreachable block (ram,0x00474f11) */
+/* WARNING: Removing unreachable block (ram,0x004755fb) */
+/* WARNING: Removing unreachable block (ram,0x00474f2a) */
+/* WARNING: Removing unreachable block (ram,0x0047526e) */
+/* WARNING: Removing unreachable block (ram,0x00474f30) */
+/* WARNING: Removing unreachable block (ram,0x00476972) */
+/* WARNING: Removing unreachable block (ram,0x004757cc) */
+/* WARNING: Removing unreachable block (ram,0x00475d08) */
+/* WARNING: Removing unreachable block (ram,0x00475d1c) */
+/* WARNING: Removing unreachable block (ram,0x0047671f) */
+/* WARNING: Removing unreachable block (ram,0x00475d22) */
+/* WARNING: Removing unreachable block (ram,0x00476982) */
+/* WARNING: Removing unreachable block (ram,0x0047681c) */
+/* WARNING: Removing unreachable block (ram,0x004760c8) */
+/* WARNING: Removing unreachable block (ram,0x004760d8) */
+/* WARNING: Removing unreachable block (ram,0x004752bb) */
+/* WARNING: Removing unreachable block (ram,0x004752c4) */
+/* WARNING: Removing unreachable block (ram,0x004760de) */
+/* WARNING: Removing unreachable block (ram,0x00474855) */
+/* WARNING: Removing unreachable block (ram,0x00474869) */
+/* WARNING: Removing unreachable block (ram,0x004766a7) */
+/* WARNING: Removing unreachable block (ram,0x00476236) */
+/* WARNING: Removing unreachable block (ram,0x0047625e) */
+/* WARNING: Removing unreachable block (ram,0x00476264) */
+/* WARNING: Removing unreachable block (ram,0x00476b62) */
+/* WARNING: Removing unreachable block (ram,0x00476273) */
+/* WARNING: Removing unreachable block (ram,0x00476490) */
+/* WARNING: Removing unreachable block (ram,0x004764a0) */
+/* WARNING: Removing unreachable block (ram,0x00474f59) */
+/* WARNING: Removing unreachable block (ram,0x00476bea) */
+/* WARNING: Removing unreachable block (ram,0x00476bfe) */
+/* WARNING: Removing unreachable block (ram,0x004752ca) */
+/* WARNING: Removing unreachable block (ram,0x004766b6) */
+/* WARNING: Removing unreachable block (ram,0x004766c6) */
+/* WARNING: Removing unreachable block (ram,0x00476d1f) */
+/* WARNING: Removing unreachable block (ram,0x0047536b) */
+/* WARNING: Removing unreachable block (ram,0x00476d28) */
+/* WARNING: Removing unreachable block (ram,0x00475ff8) */
+/* WARNING: Removing unreachable block (ram,0x0047643b) */
+/* WARNING: Removing unreachable block (ram,0x00476d2e) */
+/* WARNING: Removing unreachable block (ram,0x004766cc) */
+/* WARNING: Removing unreachable block (ram,0x00476c04) */
+/* WARNING: Removing unreachable block (ram,0x00476a1d) */
+/* WARNING: Removing unreachable block (ram,0x00476e88) */
+/* WARNING: Removing unreachable block (ram,0x00476a2c) */
+/* WARNING: Removing unreachable block (ram,0x004764a6) */
+/* WARNING: Removing unreachable block (ram,0x0047566c) */
+/* WARNING: Removing unreachable block (ram,0x00474c33) */
+/* WARNING: Removing unreachable block (ram,0x00475689) */
+/* WARNING: Removing unreachable block (ram,0x00476e64) */
+/* WARNING: Removing unreachable block (ram,0x0047568f) */
+/* WARNING: Removing unreachable block (ram,0x004756b4) */
+/* WARNING: Removing unreachable block (ram,0x00476300) */
+/* WARNING: Removing unreachable block (ram,0x00476309) */
+/* WARNING: Removing unreachable block (ram,0x00474e89) */
+/* WARNING: Removing unreachable block (ram,0x00476ce7) */
+/* WARNING: Removing unreachable block (ram,0x00474f68) */
+/* WARNING: Removing unreachable block (ram,0x00474f6e) */
+/* WARNING: Removing unreachable block (ram,0x0047630f) */
+/* WARNING: Removing unreachable block (ram,0x004746f8) */
+/* WARNING: Removing unreachable block (ram,0x004756ba) */
+/* WARNING: Removing unreachable block (ram,0x00476650) */
+/* WARNING: Removing unreachable block (ram,0x00476656) */
+/* WARNING: Removing unreachable block (ram,0x00474ca4) */
+/* WARNING: Removing unreachable block (ram,0x004756dc) */
+/* WARNING: Removing unreachable block (ram,0x004748d7) */
+/* WARNING: Removing unreachable block (ram,0x0047511f) */
+/* WARNING: Removing unreachable block (ram,0x00475125) */
+/* WARNING: Removing unreachable block (ram,0x004762c7) */
+/* WARNING: Removing unreachable block (ram,0x004748e2) */
+/* WARNING: Removing unreachable block (ram,0x004761e4) */
+/* WARNING: Removing unreachable block (ram,0x004758b0) */
+/* WARNING: Removing unreachable block (ram,0x00474df6) */
+/* WARNING: Removing unreachable block (ram,0x00474dfc) */
+/* WARNING: Removing unreachable block (ram,0x0047512b) */
+/* WARNING: Removing unreachable block (ram,0x004758b6) */
+/* WARNING: Removing unreachable block (ram,0x004748e8) */
+/* WARNING: Removing unreachable block (ram,0x00474dea) */
+/* WARNING: Removing unreachable block (ram,0x004754fb) */
+/* WARNING: Removing unreachable block (ram,0x00475507) */
+/* WARNING: Removing unreachable block (ram,0x00474abc) */
+/* WARNING: Removing unreachable block (ram,0x00474812) */
+/* WARNING: Removing unreachable block (ram,0x004768a6) */
+/* WARNING: Removing unreachable block (ram,0x00475667) */
+/* WARNING: Removing unreachable block (ram,0x0047481e) */
+/* WARNING: Removing unreachable block (ram,0x0047500d) */
+/* WARNING: Removing unreachable block (ram,0x00474824) */
+/* WARNING: Removing unreachable block (ram,0x00475db4) */
+/* WARNING: Removing unreachable block (ram,0x00475dba) */
+/* WARNING: Removing unreachable block (ram,0x00476589) */
+/* WARNING: Removing unreachable block (ram,0x004761ec) */
+/* WARNING: Removing unreachable block (ram,0x00474d90) */
+/* WARNING: Removing unreachable block (ram,0x00474d96) */
+/* WARNING: Removing unreachable block (ram,0x00474e42) */
+/* WARNING: Removing unreachable block (ram,0x004753f7) */
+/* WARNING: Removing unreachable block (ram,0x004759fc) */
+/* WARNING: Removing unreachable block (ram,0x00475a02) */
+/* WARNING: Removing unreachable block (ram,0x00474ac4) */
+/* WARNING: Removing unreachable block (ram,0x00474ad0) */
+/* WARNING: Removing unreachable block (ram,0x00474ad6) */
+/* WARNING: Removing unreachable block (ram,0x00475a08) */
+/* WARNING: Removing unreachable block (ram,0x004753fd) */
+/* WARNING: Removing unreachable block (ram,0x00475403) */
+/* WARNING: Removing unreachable block (ram,0x004768e2) */
+/* WARNING: Removing unreachable block (ram,0x00474aa6) */
+/* WARNING: Removing unreachable block (ram,0x004768ee) */
+/* WARNING: Removing unreachable block (ram,0x00476748) */
+/* WARNING: Removing unreachable block (ram,0x0047577f) */
+/* WARNING: Removing unreachable block (ram,0x00476754) */
+/* WARNING: Removing unreachable block (ram,0x0047594f) */
+/* WARNING: Removing unreachable block (ram,0x004768f4) */
+/* WARNING: Removing unreachable block (ram,0x00475e27) */
+/* WARNING: Removing unreachable block (ram,0x00475e3e) */
+/* WARNING: Removing unreachable block (ram,0x004758f8) */
+/* WARNING: Removing unreachable block (ram,0x00475903) */
+/* WARNING: Removing unreachable block (ram,0x00475997) */
+/* WARNING: Removing unreachable block (ram,0x00475fb2) */
+/* WARNING: Removing unreachable block (ram,0x00475fc5) */
+/* WARNING: Removing unreachable block (ram,0x00475fcb) */
+/* WARNING: Removing unreachable block (ram,0x00476ba9) */
+/* WARNING: Removing unreachable block (ram,0x00476baf) */
+/* WARNING: Removing unreachable block (ram,0x00475fdb) */
+/* WARNING: Removing unreachable block (ram,0x00474e50) */
+/* WARNING: Removing unreachable block (ram,0x00475909) */
+/* WARNING: Removing unreachable block (ram,0x00475e44) */
+/* WARNING: Removing unreachable block (ram,0x00475dc0) */
+/* WARNING: Removing unreachable block (ram,0x0047482a) */
+/* WARNING: Removing unreachable block (ram,0x00475b99) */
+/* WARNING: Removing unreachable block (ram,0x00475ed7) */
+/* WARNING: Removing unreachable block (ram,0x00474830) */
+/* WARNING: Removing unreachable block (ram,0x0047550d) */
+/* WARNING: Removing unreachable block (ram,0x00475529) */
+/* WARNING: Removing unreachable block (ram,0x0047552f) */
+/* WARNING: Removing unreachable block (ram,0x00476895) */
+/* WARNING: Removing unreachable block (ram,0x00474b27) */
+/* WARNING: Removing unreachable block (ram,0x00474f74) */
+/* WARNING: Removing unreachable block (ram,0x00476279) */
+/* WARNING: Removing unreachable block (ram,0x00476292) */
+/* WARNING: Removing unreachable block (ram,0x00475205) */
+/* WARNING: Removing unreachable block (ram,0x0047675a) */
+/* WARNING: Removing unreachable block (ram,0x004762c2) */
+/* WARNING: Removing unreachable block (ram,0x00475212) */
+/* WARNING: Removing unreachable block (ram,0x00475218) */
+/* WARNING: Removing unreachable block (ram,0x00475582) */
+/* WARNING: Removing unreachable block (ram,0x00476298) */
+/* WARNING: Removing unreachable block (ram,0x004758e4) */
+/* WARNING: Removing unreachable block (ram,0x0047486f) */
+/* WARNING: Removing unreachable block (ram,0x00475789) */
+/* WARNING: Removing unreachable block (ram,0x00476988) */
+/* WARNING: Removing unreachable block (ram,0x00474bc8) */
+/* WARNING: Removing unreachable block (ram,0x00474cb8) */
+/* WARNING: Removing unreachable block (ram,0x004759f2) */
+/* WARNING: Removing unreachable block (ram,0x0047644a) */
+/* WARNING: Removing unreachable block (ram,0x00476450) */
+/* WARNING: Removing unreachable block (ram,0x004750ab) */
+/* WARNING: Removing unreachable block (ram,0x00474b59) */
+/* WARNING: Removing unreachable block (ram,0x004750b1) */
+/* WARNING: Removing unreachable block (ram,0x00475824) */
+/* WARNING: Removing unreachable block (ram,0x004750c5) */
+/* WARNING: Removing unreachable block (ram,0x004750cb) */
+/* WARNING: Removing unreachable block (ram,0x00476598) */
+/* WARNING: Removing unreachable block (ram,0x004750e4) */
+/* WARNING: Removing unreachable block (ram,0x004750ea) */
+/* WARNING: Removing unreachable block (ram,0x004750f0) */
+/* WARNING: Removing unreachable block (ram,0x00475976) */
+/* WARNING: Removing unreachable block (ram,0x00474cbd) */
+/* WARNING: Removing unreachable block (ram,0x0047655f) */
+/* WARNING: Removing unreachable block (ram,0x00476565) */
+/* WARNING: Removing unreachable block (ram,0x00475b11) */
+/* WARNING: Removing unreachable block (ram,0x00475ccc) */
+/* WARNING: Removing unreachable block (ram,0x0047642a) */
+/* WARNING: Removing unreachable block (ram,0x00474b38) */
+/* WARNING: Removing unreachable block (ram,0x00474b3e) */
+/* WARNING: Removing unreachable block (ram,0x00475d28) */
+/* WARNING: Removing unreachable block (ram,0x00475d33) */
+/* WARNING: Removing unreachable block (ram,0x00474b44) */
+/* WARNING: Removing unreachable block (ram,0x00476430) */
+/* WARNING: Removing unreachable block (ram,0x00474be3) */
+/* WARNING: Removing unreachable block (ram,0x00475cd2) */
+/* WARNING: Removing unreachable block (ram,0x00476d9e) */
+/* WARNING: Removing unreachable block (ram,0x00475cd8) */
+/* WARNING: Removing unreachable block (ram,0x00475ce5) */
+/* WARNING: Removing unreachable block (ram,0x00474d9d) */
+/* WARNING: Removing unreachable block (ram,0x00474dab) */
+/* WARNING: Removing unreachable block (ram,0x00476436) */
+/* WARNING: Removing unreachable block (ram,0x00475ceb) */
+/* WARNING: Removing unreachable block (ram,0x004750f6) */
+/* WARNING: Removing unreachable block (ram,0x00474c74) */
+/* WARNING: Removing unreachable block (ram,0x00474ef2) */
+/* WARNING: Removing unreachable block (ram,0x004765f5) */
+/* WARNING: Removing unreachable block (ram,0x00474c7a) */
+/* WARNING: Removing unreachable block (ram,0x00476bb5) */
+/* WARNING: Removing unreachable block (ram,0x00476778) */
+/* WARNING: Removing unreachable block (ram,0x00474c8e) */
+/* WARNING: Removing unreachable block (ram,0x0047683c) */
+/* WARNING: Removing unreachable block (ram,0x00474998) */
+/* WARNING: Removing unreachable block (ram,0x0047571e) */
+/* WARNING: Removing unreachable block (ram,0x00476409) */
+/* WARNING: Removing unreachable block (ram,0x00475476) */
+/* WARNING: Removing unreachable block (ram,0x00475347) */
+/* WARNING: Removing unreachable block (ram,0x00474d70) */
+/* WARNING: Removing unreachable block (ram,0x0040c0e0) */
+/* WARNING: Removing unreachable block (ram,0x004767e1) */
+/* WARNING: Removing unreachable block (ram,0x00476b1e) */
+/* WARNING: Removing unreachable block (ram,0x00475592) */
+/* WARNING: Removing unreachable block (ram,0x00475a58) */
+/* WARNING: Removing unreachable block (ram,0x0047690f) */
+/* WARNING: Removing unreachable block (ram,0x00475a6c) */
+/* WARNING: Removing unreachable block (ram,0x00475f99) */
+/* WARNING: Removing unreachable block (ram,0x00475a72) */
+/* WARNING: Removing unreachable block (ram,0x00476b24) */
+/* WARNING: Removing unreachable block (ram,0x0040c02c) */
+/* WARNING: Removing unreachable block (ram,0x00474dca) */
+/* WARNING: Removing unreachable block (ram,0x00475efc) */
+/* WARNING: Removing unreachable block (ram,0x00474d29) */
+/* WARNING: Removing unreachable block (ram,0x00474ec1) */
+/* WARNING: Removing unreachable block (ram,0x00475ed2) */
+/* WARNING: Removing unreachable block (ram,0x00475617) */
+/* WARNING: Removing unreachable block (ram,0x0047475f) */
+/* WARNING: Removing unreachable block (ram,0x00476b38) */
+/* WARNING: Removing unreachable block (ram,0x00474ffc) */
+/* WARNING: Removing unreachable block (ram,0x00474c94) */
+/* WARNING: Removing unreachable block (ram,0x00474de5) */
+/* WARNING: Removing unreachable block (ram,0x004762ae) */
+/* WARNING: Removing unreachable block (ram,0x004746f2) */
+/* WARNING: Removing unreachable block (ram,0x0047613c) */
+/* WARNING: Removing unreachable block (ram,0x0047614a) */
+/* WARNING: Removing unreachable block (ram,0x00476362) */
+/* WARNING: Removing unreachable block (ram,0x00475a88) */
+/* WARNING: Removing unreachable block (ram,0x0040c15e) */
+/* WARNING: Removing unreachable block (ram,0x00476396) */
+/* WARNING: Removing unreachable block (ram,0x00475a92) */
+/* WARNING: Removing unreachable block (ram,0x0040c122) */
+/* WARNING: Removing unreachable block (ram,0x00476150) */
+/* WARNING: Removing unreachable block (ram,0x004763a8) */
+/* WARNING: Removing unreachable block (ram,0x004746f1) */
+/* WARNING: Removing unreachable block (ram,0x00475a9d) */
+/* WARNING: Removing unreachable block (ram,0x0040c0f2) */
+
+void stub_4747c1(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+                    /* WARNING: Could not recover jumptable at 0x0040c020. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __vbaChkstk();
+  return;
+}
+
+
+========================================
+// Function stub_474a3c @ 0x474a3c (size=973)
+
+/* WARNING (jumptable): Unable to track spacebase fully for stack */
+/* WARNING: Possible PIC construction at 0x00474a57: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a76: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475722: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475734: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0047499f: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749b7: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749cf: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749e7: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749ff: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476793: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0047661b: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0047616d: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475284: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475299: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00474777: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004750d3: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475168: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004762db: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476e9f: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004765af: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476467: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476113: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475dc7: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475910: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475955: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00474a9a: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a19: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a35: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476d79: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476d8b: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a98: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476e28: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x00475a9d) */
+/* WARNING: Removing unreachable block (ram,0x00476d90) */
+/* WARNING: Removing unreachable block (ram,0x00476d7e) */
+/* WARNING: Removing unreachable block (ram,0x00475a3a) */
+/* WARNING: Removing unreachable block (ram,0x00475a1e) */
+/* WARNING: Removing unreachable block (ram,0x00474a9f) */
+/* WARNING: Removing unreachable block (ram,0x00475c42) */
+/* WARNING: Removing unreachable block (ram,0x00475c4e) */
+/* WARNING: Removing unreachable block (ram,0x00476833) */
+/* WARNING: Removing unreachable block (ram,0x0047595a) */
+/* WARNING: Removing unreachable block (ram,0x00475970) */
+/* WARNING: Removing unreachable block (ram,0x00476227) */
+/* WARNING: Removing unreachable block (ram,0x00476230) */
+/* WARNING: Removing unreachable block (ram,0x00474a83) */
+/* WARNING: Removing unreachable block (ram,0x00475915) */
+/* WARNING: Removing unreachable block (ram,0x00475dcc) */
+/* WARNING: Removing unreachable block (ram,0x00476118) */
+/* WARNING: Removing unreachable block (ram,0x00476867) */
+/* WARNING: Removing unreachable block (ram,0x0047646c) */
+/* WARNING: Removing unreachable block (ram,0x004760f8) */
+/* WARNING: Removing unreachable block (ram,0x004765b4) */
+/* WARNING: Removing unreachable block (ram,0x00475b68) */
+/* WARNING: Removing unreachable block (ram,0x00476ea4) */
+/* WARNING: Removing unreachable block (ram,0x004762e0) */
+/* WARNING: Removing unreachable block (ram,0x0047516d) */
+/* WARNING: Removing unreachable block (ram,0x004750d8) */
+/* WARNING: Removing unreachable block (ram,0x00476598) */
+/* WARNING: Removing unreachable block (ram,0x004750e4) */
+/* WARNING: Removing unreachable block (ram,0x0047477c) */
+/* WARNING: Removing unreachable block (ram,0x00474792) */
+/* WARNING: Removing unreachable block (ram,0x004768b5) */
+/* WARNING: Removing unreachable block (ram,0x0047529e) */
+/* WARNING: Removing unreachable block (ram,0x00475289) */
+/* WARNING: Removing unreachable block (ram,0x00476172) */
+/* WARNING: Removing unreachable block (ram,0x0047524d) */
+/* WARNING: Removing unreachable block (ram,0x00475268) */
+/* WARNING: Removing unreachable block (ram,0x00476620) */
+/* WARNING: Removing unreachable block (ram,0x00476a46) */
+/* WARNING: Removing unreachable block (ram,0x00476a4c) */
+/* WARNING: Removing unreachable block (ram,0x00476000) */
+/* WARNING: Removing unreachable block (ram,0x00476798) */
+/* WARNING: Removing unreachable block (ram,0x0047548d) */
+/* WARNING: Removing unreachable block (ram,0x00475ab4) */
+/* WARNING: Removing unreachable block (ram,0x00475ac2) */
+/* WARNING: Removing unreachable block (ram,0x00475ac8) */
+/* WARNING: Removing unreachable block (ram,0x00476e77) */
+/* WARNING: Removing unreachable block (ram,0x00474a04) */
+/* WARNING: Removing unreachable block (ram,0x004749ec) */
+/* WARNING: Removing unreachable block (ram,0x004749d4) */
+/* WARNING: Removing unreachable block (ram,0x004749bc) */
+/* WARNING: Removing unreachable block (ram,0x004749a4) */
+/* WARNING: Removing unreachable block (ram,0x00475739) */
+/* WARNING: Removing unreachable block (ram,0x00475727) */
+/* WARNING: Removing unreachable block (ram,0x00475a7b) */
+/* WARNING: Removing unreachable block (ram,0x00474a5c) */
+/* WARNING: Removing unreachable block (ram,0x0047555e) */
+/* WARNING: Removing unreachable block (ram,0x004754d7) */
+/* WARNING: Removing unreachable block (ram,0x004754e3) */
+/* WARNING: Removing unreachable block (ram,0x0047583f) */
+/* WARNING: Removing unreachable block (ram,0x0047586b) */
+/* WARNING: Removing unreachable block (ram,0x00475c73) */
+/* WARNING: Removing unreachable block (ram,0x00475871) */
+/* WARNING: Removing unreachable block (ram,0x004754e9) */
+/* WARNING: Removing unreachable block (ram,0x00476ad5) */
+/* WARNING: Removing unreachable block (ram,0x00476af2) */
+/* WARNING: Removing unreachable block (ram,0x00476b0c) */
+/* WARNING: Removing unreachable block (ram,0x004763c3) */
+/* WARNING: Removing unreachable block (ram,0x00476b12) */
+/* WARNING: Removing unreachable block (ram,0x00474ff2) */
+/* WARNING: Removing unreachable block (ram,0x00476e0b) */
+/* WARNING: Removing unreachable block (ram,0x00476b18) */
+/* WARNING: Removing unreachable block (ram,0x00475c54) */
+/* WARNING: Removing unreachable block (ram,0x00474dcf) */
+/* WARNING: Removing unreachable block (ram,0x00475c5a) */
+/* WARNING: Removing unreachable block (ram,0x00476cbc) */
+/* WARNING: Removing unreachable block (ram,0x00475f8d) */
+/* WARNING: Removing unreachable block (ram,0x00475f93) */
+/* WARNING: Removing unreachable block (ram,0x00476dae) */
+/* WARNING: Removing unreachable block (ram,0x00475c60) */
+/* WARNING: Removing unreachable block (ram,0x004767aa) */
+/* WARNING: Removing unreachable block (ram,0x004757fe) */
+/* WARNING: Removing unreachable block (ram,0x0047580d) */
+/* WARNING: Removing unreachable block (ram,0x00475818) */
+/* WARNING: Removing unreachable block (ram,0x004759a8) */
+/* WARNING: Removing unreachable block (ram,0x004767b6) */
+/* WARNING: Removing unreachable block (ram,0x00475cc1) */
+/* WARNING: Removing unreachable block (ram,0x004767bc) */
+/* WARNING: Removing unreachable block (ram,0x004767c2) */
+/* WARNING: Removing unreachable block (ram,0x004757bb) */
+/* WARNING: Removing unreachable block (ram,0x004767c8) */
+/* WARNING: Removing unreachable block (ram,0x004767db) */
+/* WARNING: Removing unreachable block (ram,0x00474f02) */
+/* WARNING: Removing unreachable block (ram,0x00475300) */
+/* WARNING: Removing unreachable block (ram,0x00474d57) */
+/* WARNING: Removing unreachable block (ram,0x00474d6a) */
+/* WARNING: Removing unreachable block (ram,0x0047656b) */
+/* WARNING: Removing unreachable block (ram,0x00474e02) */
+/* WARNING: Removing unreachable block (ram,0x00474e0e) */
+/* WARNING: Removing unreachable block (ram,0x0047501c) */
+/* WARNING: Removing unreachable block (ram,0x00474e14) */
+/* WARNING: Removing unreachable block (ram,0x0047533b) */
+/* WARNING: Removing unreachable block (ram,0x00475341) */
+/* WARNING: Removing unreachable block (ram,0x00476a32) */
+/* WARNING: Removing unreachable block (ram,0x00475e7b) */
+/* WARNING: Removing unreachable block (ram,0x00475e81) */
+/* WARNING: Removing unreachable block (ram,0x00474e33) */
+/* WARNING: Removing unreachable block (ram,0x00475936) */
+/* WARNING: Removing unreachable block (ram,0x00475949) */
+/* WARNING: Removing unreachable block (ram,0x00476573) */
+/* WARNING: Removing unreachable block (ram,0x00476583) */
+/* WARNING: Removing unreachable block (ram,0x00474bb9) */
+/* WARNING: Removing unreachable block (ram,0x00475e87) */
+/* WARNING: Removing unreachable block (ram,0x00475416) */
+/* WARNING: Removing unreachable block (ram,0x0047541c) */
+/* WARNING: Removing unreachable block (ram,0x0047692a) */
+/* WARNING: Removing unreachable block (ram,0x004746fe) */
+/* WARNING: Removing unreachable block (ram,0x00474704) */
+/* WARNING: Removing unreachable block (ram,0x0047470a) */
+/* WARNING: Removing unreachable block (ram,0x00475422) */
+/* WARNING: Removing unreachable block (ram,0x00475428) */
+/* WARNING: Removing unreachable block (ram,0x00476a7a) */
+/* WARNING: Removing unreachable block (ram,0x00476a87) */
+/* WARNING: Removing unreachable block (ram,0x0047542e) */
+/* WARNING: Removing unreachable block (ram,0x00475434) */
+/* WARNING: Removing unreachable block (ram,0x004761fb) */
+/* WARNING: Removing unreachable block (ram,0x004760a5) */
+/* WARNING: Removing unreachable block (ram,0x0047543a) */
+/* WARNING: Removing unreachable block (ram,0x00475470) */
+/* WARNING: Removing unreachable block (ram,0x004763ea) */
+/* WARNING: Removing unreachable block (ram,0x00476403) */
+/* WARNING: Removing unreachable block (ram,0x00475195) */
+/* WARNING: Removing unreachable block (ram,0x004756e2) */
+/* WARNING: Removing unreachable block (ram,0x004750ea) */
+/* WARNING: Removing unreachable block (ram,0x004750f0) */
+/* WARNING: Removing unreachable block (ram,0x00475976) */
+/* WARNING: Removing unreachable block (ram,0x00474cbd) */
+/* WARNING: Removing unreachable block (ram,0x0047655f) */
+/* WARNING: Removing unreachable block (ram,0x00476565) */
+/* WARNING: Removing unreachable block (ram,0x00475b11) */
+/* WARNING: Removing unreachable block (ram,0x00475ccc) */
+/* WARNING: Removing unreachable block (ram,0x00475cd2) */
+/* WARNING: Removing unreachable block (ram,0x00476d9e) */
+/* WARNING: Removing unreachable block (ram,0x00475cd8) */
+/* WARNING: Removing unreachable block (ram,0x00475ce5) */
+/* WARNING: Removing unreachable block (ram,0x00475ceb) */
+/* WARNING: Removing unreachable block (ram,0x004750f6) */
+/* WARNING: Removing unreachable block (ram,0x00475119) */
+/* WARNING: Removing unreachable block (ram,0x00475718) */
+/* WARNING: Removing unreachable block (ram,0x004747f3) */
+/* WARNING: Removing unreachable block (ram,0x0047480a) */
+/* WARNING: Removing unreachable block (ram,0x00474c6e) */
+/* WARNING: Removing unreachable block (ram,0x00475fe1) */
+/* WARNING: Removing unreachable block (ram,0x00475b07) */
+/* WARNING: Removing unreachable block (ram,0x00475fe7) */
+/* WARNING: Removing unreachable block (ram,0x00475fed) */
+/* WARNING: Removing unreachable block (ram,0x004750a5) */
+/* WARNING: Removing unreachable block (ram,0x00476444) */
+/* WARNING: Removing unreachable block (ram,0x00474f79) */
+/* WARNING: Removing unreachable block (ram,0x00474f7f) */
+/* WARNING: Removing unreachable block (ram,0x00475fa3) */
+/* WARNING: Removing unreachable block (ram,0x004751a5) */
+/* WARNING: Removing unreachable block (ram,0x00474f85) */
+/* WARNING: Removing unreachable block (ram,0x00476425) */
+/* WARNING: Removing unreachable block (ram,0x00474f9e) */
+/* WARNING: Removing unreachable block (ram,0x00474fa4) */
+/* WARNING: Removing unreachable block (ram,0x00474faa) */
+/* WARNING: Removing unreachable block (ram,0x00475b29) */
+/* WARNING: Removing unreachable block (ram,0x004755de) */
+/* WARNING: Removing unreachable block (ram,0x00476a96) */
+/* WARNING: Removing unreachable block (ram,0x00476aab) */
+/* WARNING: Removing unreachable block (ram,0x00476ab1) */
+/* WARNING: Removing unreachable block (ram,0x00476ac5) */
+/* WARNING: Removing unreachable block (ram,0x00476acb) */
+/* WARNING: Removing unreachable block (ram,0x00474fb0) */
+/* WARNING: Removing unreachable block (ram,0x00474fc9) */
+/* WARNING: Removing unreachable block (ram,0x00476992) */
+/* WARNING: Removing unreachable block (ram,0x00474b4d) */
+/* WARNING: Removing unreachable block (ram,0x00476a17) */
+/* WARNING: Removing unreachable block (ram,0x00474fcf) */
+/* WARNING: Removing unreachable block (ram,0x00474b61) */
+/* WARNING: Removing unreachable block (ram,0x00474b67) */
+/* WARNING: Removing unreachable block (ram,0x00474b6d) */
+/* WARNING: Removing unreachable block (ram,0x004759e6) */
+/* WARNING: Removing unreachable block (ram,0x004759ec) */
+/* WARNING: Removing unreachable block (ram,0x004752a9) */
+/* WARNING: Removing unreachable block (ram,0x00474c4b) */
+/* WARNING: Removing unreachable block (ram,0x00476b4f) */
+/* WARNING: Removing unreachable block (ram,0x00476b5c) */
+/* WARNING: Removing unreachable block (ram,0x00475ee0) */
+/* WARNING: Removing unreachable block (ram,0x00475eea) */
+/* WARNING: Removing unreachable block (ram,0x00475375) */
+/* WARNING: Removing unreachable block (ram,0x00474c68) */
+/* WARNING: Removing unreachable block (ram,0x00476846) */
+/* WARNING: Removing unreachable block (ram,0x00476941) */
+/* WARNING: Removing unreachable block (ram,0x00476956) */
+/* WARNING: Removing unreachable block (ram,0x00476932) */
+/* WARNING: Removing unreachable block (ram,0x0047693b) */
+/* WARNING: Removing unreachable block (ram,0x00476184) */
+/* WARNING: Removing unreachable block (ram,0x0047695c) */
+/* WARNING: Removing unreachable block (ram,0x0047696c) */
+/* WARNING: Removing unreachable block (ram,0x00474f11) */
+/* WARNING: Removing unreachable block (ram,0x004755fb) */
+/* WARNING: Removing unreachable block (ram,0x00474f2a) */
+/* WARNING: Removing unreachable block (ram,0x0047526e) */
+/* WARNING: Removing unreachable block (ram,0x00474f30) */
+/* WARNING: Removing unreachable block (ram,0x00476972) */
+/* WARNING: Removing unreachable block (ram,0x004757cc) */
+/* WARNING: Removing unreachable block (ram,0x00475d08) */
+/* WARNING: Removing unreachable block (ram,0x00475d1c) */
+/* WARNING: Removing unreachable block (ram,0x0047671f) */
+/* WARNING: Removing unreachable block (ram,0x00475d22) */
+/* WARNING: Removing unreachable block (ram,0x00476982) */
+/* WARNING: Removing unreachable block (ram,0x0047681c) */
+/* WARNING: Removing unreachable block (ram,0x004760c8) */
+/* WARNING: Removing unreachable block (ram,0x004760d8) */
+/* WARNING: Removing unreachable block (ram,0x004752bb) */
+/* WARNING: Removing unreachable block (ram,0x004752c4) */
+/* WARNING: Removing unreachable block (ram,0x004760de) */
+/* WARNING: Removing unreachable block (ram,0x00474855) */
+/* WARNING: Removing unreachable block (ram,0x00474869) */
+/* WARNING: Removing unreachable block (ram,0x004766a7) */
+/* WARNING: Removing unreachable block (ram,0x00476236) */
+/* WARNING: Removing unreachable block (ram,0x0047625e) */
+/* WARNING: Removing unreachable block (ram,0x00476264) */
+/* WARNING: Removing unreachable block (ram,0x00476b62) */
+/* WARNING: Removing unreachable block (ram,0x00476273) */
+/* WARNING: Removing unreachable block (ram,0x00476490) */
+/* WARNING: Removing unreachable block (ram,0x004764a0) */
+/* WARNING: Removing unreachable block (ram,0x00474f59) */
+/* WARNING: Removing unreachable block (ram,0x00476bea) */
+/* WARNING: Removing unreachable block (ram,0x00476bfe) */
+/* WARNING: Removing unreachable block (ram,0x004752ca) */
+/* WARNING: Removing unreachable block (ram,0x004766b6) */
+/* WARNING: Removing unreachable block (ram,0x004766c6) */
+/* WARNING: Removing unreachable block (ram,0x00476d1f) */
+/* WARNING: Removing unreachable block (ram,0x0047536b) */
+/* WARNING: Removing unreachable block (ram,0x00476d28) */
+/* WARNING: Removing unreachable block (ram,0x00475ff8) */
+/* WARNING: Removing unreachable block (ram,0x0047643b) */
+/* WARNING: Removing unreachable block (ram,0x00476d2e) */
+/* WARNING: Removing unreachable block (ram,0x004766cc) */
+/* WARNING: Removing unreachable block (ram,0x00476c04) */
+/* WARNING: Removing unreachable block (ram,0x00476a1d) */
+/* WARNING: Removing unreachable block (ram,0x00476e88) */
+/* WARNING: Removing unreachable block (ram,0x00476a2c) */
+/* WARNING: Removing unreachable block (ram,0x004764a6) */
+/* WARNING: Removing unreachable block (ram,0x0047566c) */
+/* WARNING: Removing unreachable block (ram,0x00474c33) */
+/* WARNING: Removing unreachable block (ram,0x00475689) */
+/* WARNING: Removing unreachable block (ram,0x00476e64) */
+/* WARNING: Removing unreachable block (ram,0x0047568f) */
+/* WARNING: Removing unreachable block (ram,0x004756b4) */
+/* WARNING: Removing unreachable block (ram,0x00476300) */
+/* WARNING: Removing unreachable block (ram,0x00476309) */
+/* WARNING: Removing unreachable block (ram,0x00474e89) */
+/* WARNING: Removing unreachable block (ram,0x00476ce7) */
+/* WARNING: Removing unreachable block (ram,0x0047630f) */
+/* WARNING: Removing unreachable block (ram,0x004746f8) */
+/* WARNING: Removing unreachable block (ram,0x004756ba) */
+/* WARNING: Removing unreachable block (ram,0x00476650) */
+/* WARNING: Removing unreachable block (ram,0x00476656) */
+/* WARNING: Removing unreachable block (ram,0x00474ca4) */
+/* WARNING: Removing unreachable block (ram,0x004756dc) */
+/* WARNING: Removing unreachable block (ram,0x004748d7) */
+/* WARNING: Removing unreachable block (ram,0x0047511f) */
+/* WARNING: Removing unreachable block (ram,0x00475125) */
+/* WARNING: Removing unreachable block (ram,0x004762c7) */
+/* WARNING: Removing unreachable block (ram,0x004748e2) */
+/* WARNING: Removing unreachable block (ram,0x004761e4) */
+/* WARNING: Removing unreachable block (ram,0x004758b0) */
+/* WARNING: Removing unreachable block (ram,0x00474df6) */
+/* WARNING: Removing unreachable block (ram,0x0047642a) */
+/* WARNING: Removing unreachable block (ram,0x00474b38) */
+/* WARNING: Removing unreachable block (ram,0x00474b3e) */
+/* WARNING: Removing unreachable block (ram,0x00475d28) */
+/* WARNING: Removing unreachable block (ram,0x00475d33) */
+/* WARNING: Removing unreachable block (ram,0x00476430) */
+/* WARNING: Removing unreachable block (ram,0x00474be3) */
+/* WARNING: Removing unreachable block (ram,0x00474dfc) */
+/* WARNING: Removing unreachable block (ram,0x0047512b) */
+/* WARNING: Removing unreachable block (ram,0x004758b6) */
+/* WARNING: Removing unreachable block (ram,0x00476279) */
+/* WARNING: Removing unreachable block (ram,0x00476292) */
+/* WARNING: Removing unreachable block (ram,0x00475205) */
+/* WARNING: Removing unreachable block (ram,0x00475212) */
+/* WARNING: Removing unreachable block (ram,0x0047613c) */
+/* WARNING: Removing unreachable block (ram,0x0047614a) */
+/* WARNING: Removing unreachable block (ram,0x00476362) */
+/* WARNING: Removing unreachable block (ram,0x00475a88) */
+/* WARNING: Removing unreachable block (ram,0x00476396) */
+/* WARNING: Removing unreachable block (ram,0x00475a92) */
+/* WARNING: Removing unreachable block (ram,0x0047639c) */
+/* WARNING: Removing unreachable block (ram,0x004763a2) */
+/* WARNING: Removing unreachable block (ram,0x00476dd1) */
+/* WARNING: Removing unreachable block (ram,0x0047612a) */
+/* WARNING: Removing unreachable block (ram,0x00476136) */
+/* WARNING: Removing unreachable block (ram,0x00474eb9) */
+/* WARNING: Removing unreachable block (ram,0x0047665c) */
+/* WARNING: Removing unreachable block (ram,0x00475e10) */
+/* WARNING: Removing unreachable block (ram,0x00475093) */
+/* WARNING: Removing unreachable block (ram,0x0047509f) */
+/* WARNING: Removing unreachable block (ram,0x00474b91) */
+/* WARNING: Removing unreachable block (ram,0x00474ba1) */
+/* WARNING: Removing unreachable block (ram,0x004759cb) */
+/* WARNING: Removing unreachable block (ram,0x004765d9) */
+/* WARNING: Removing unreachable block (ram,0x00474f43) */
+/* WARNING: Removing unreachable block (ram,0x00474f49) */
+/* WARNING: Removing unreachable block (ram,0x004765ef) */
+/* WARNING: Removing unreachable block (ram,0x00476b6b) */
+/* WARNING: Removing unreachable block (ram,0x004766e3) */
+/* WARNING: Removing unreachable block (ram,0x00476b78) */
+/* WARNING: Removing unreachable block (ram,0x00476b7e) */
+/* WARNING: Removing unreachable block (ram,0x00476b9e) */
+/* WARNING: Removing unreachable block (ram,0x00474e62) */
+/* WARNING: Removing unreachable block (ram,0x00474ba7) */
+/* WARNING: Removing unreachable block (ram,0x00476668) */
+/* WARNING: Removing unreachable block (ram,0x00475bad) */
+/* WARNING: Removing unreachable block (ram,0x0047666e) */
+/* WARNING: Removing unreachable block (ram,0x00476524) */
+/* WARNING: Removing unreachable block (ram,0x00474dd9) */
+/* WARNING: Removing unreachable block (ram,0x00474ddf) */
+/* WARNING: Removing unreachable block (ram,0x00476b29) */
+/* WARNING: Removing unreachable block (ram,0x00476b32) */
+/* WARNING: Removing unreachable block (ram,0x00475e15) */
+/* WARNING: Removing unreachable block (ram,0x00476e47) */
+/* WARNING: Removing unreachable block (ram,0x00474753) */
+/* WARNING: Removing unreachable block (ram,0x00474f4f) */
+/* WARNING: Removing unreachable block (ram,0x00474759) */
+/* WARNING: Removing unreachable block (ram,0x00474d18) */
+/* WARNING: Removing unreachable block (ram,0x00474f68) */
+/* WARNING: Removing unreachable block (ram,0x00474f6e) */
+/* WARNING: Removing unreachable block (ram,0x00474d23) */
+/* WARNING: Removing unreachable block (ram,0x00474a6e) */
+/* WARNING: Removing unreachable block (ram,0x00474db0) */
+/* WARNING: Removing unreachable block (ram,0x00474db6) */
+/* WARNING: Removing unreachable block (ram,0x0047663e) */
+/* WARNING: Removing unreachable block (ram,0x00474dbc) */
+/* WARNING: Removing unreachable block (ram,0x00474dc4) */
+/* WARNING: Removing unreachable block (ram,0x00476db7) */
+/* WARNING: Removing unreachable block (ram,0x00476a52) */
+/* WARNING: Removing unreachable block (ram,0x00476a62) */
+/* WARNING: Removing unreachable block (ram,0x00475d3d) */
+/* WARNING: Removing unreachable block (ram,0x00475d46) */
+/* WARNING: Removing unreachable block (ram,0x00475f12) */
+/* WARNING: Removing unreachable block (ram,0x00474824) */
+/* WARNING: Removing unreachable block (ram,0x00475db4) */
+/* WARNING: Removing unreachable block (ram,0x00475dba) */
+/* WARNING: Removing unreachable block (ram,0x00476589) */
+/* WARNING: Removing unreachable block (ram,0x004761ec) */
+/* WARNING: Removing unreachable block (ram,0x00474d90) */
+/* WARNING: Removing unreachable block (ram,0x00474d96) */
+/* WARNING: Removing unreachable block (ram,0x00474e42) */
+/* WARNING: Removing unreachable block (ram,0x004753f7) */
+/* WARNING: Removing unreachable block (ram,0x004759fc) */
+/* WARNING: Removing unreachable block (ram,0x00475a02) */
+/* WARNING: Removing unreachable block (ram,0x00474ac4) */
+/* WARNING: Removing unreachable block (ram,0x00474ad0) */
+/* WARNING: Removing unreachable block (ram,0x00474ad6) */
+/* WARNING: Removing unreachable block (ram,0x00475a08) */
+/* WARNING: Removing unreachable block (ram,0x004753fd) */
+/* WARNING: Removing unreachable block (ram,0x00475403) */
+/* WARNING: Removing unreachable block (ram,0x004768e2) */
+/* WARNING: Removing unreachable block (ram,0x00474aa6) */
+/* WARNING: Removing unreachable block (ram,0x004768ee) */
+/* WARNING: Removing unreachable block (ram,0x00476748) */
+/* WARNING: Removing unreachable block (ram,0x0047577f) */
+/* WARNING: Removing unreachable block (ram,0x00476754) */
+/* WARNING: Removing unreachable block (ram,0x0047594f) */
+/* WARNING: Removing unreachable block (ram,0x0047675a) */
+/* WARNING: Removing unreachable block (ram,0x004762c2) */
+/* WARNING: Removing unreachable block (ram,0x004768f4) */
+/* WARNING: Removing unreachable block (ram,0x00475e27) */
+/* WARNING: Removing unreachable block (ram,0x00475e3e) */
+/* WARNING: Removing unreachable block (ram,0x004758f8) */
+/* WARNING: Removing unreachable block (ram,0x00475903) */
+/* WARNING: Removing unreachable block (ram,0x00475997) */
+/* WARNING: Removing unreachable block (ram,0x00475fb2) */
+/* WARNING: Removing unreachable block (ram,0x00475fc5) */
+/* WARNING: Removing unreachable block (ram,0x004748e8) */
+/* WARNING: Removing unreachable block (ram,0x00474dea) */
+/* WARNING: Removing unreachable block (ram,0x004754fb) */
+/* WARNING: Removing unreachable block (ram,0x00475507) */
+/* WARNING: Removing unreachable block (ram,0x00474abc) */
+/* WARNING: Removing unreachable block (ram,0x00474812) */
+/* WARNING: Removing unreachable block (ram,0x004768a6) */
+/* WARNING: Removing unreachable block (ram,0x00475667) */
+/* WARNING: Removing unreachable block (ram,0x0047481e) */
+/* WARNING: Removing unreachable block (ram,0x0047500d) */
+/* WARNING: Removing unreachable block (ram,0x0047550d) */
+/* WARNING: Removing unreachable block (ram,0x00475529) */
+/* WARNING: Removing unreachable block (ram,0x0047552f) */
+/* WARNING: Removing unreachable block (ram,0x00476895) */
+/* WARNING: Removing unreachable block (ram,0x00474b27) */
+/* WARNING: Removing unreachable block (ram,0x00474f74) */
+/* WARNING: Removing unreachable block (ram,0x00475fcb) */
+/* WARNING: Removing unreachable block (ram,0x00476ba9) */
+/* WARNING: Removing unreachable block (ram,0x00476baf) */
+/* WARNING: Removing unreachable block (ram,0x00475fdb) */
+/* WARNING: Removing unreachable block (ram,0x00474e50) */
+/* WARNING: Removing unreachable block (ram,0x00474b44) */
+/* WARNING: Removing unreachable block (ram,0x00475909) */
+/* WARNING: Removing unreachable block (ram,0x00475e44) */
+/* WARNING: Removing unreachable block (ram,0x00474d9d) */
+/* WARNING: Removing unreachable block (ram,0x00474dab) */
+/* WARNING: Removing unreachable block (ram,0x00476436) */
+/* WARNING: Removing unreachable block (ram,0x00475dc0) */
+/* WARNING: Removing unreachable block (ram,0x0047482a) */
+/* WARNING: Removing unreachable block (ram,0x00475b99) */
+/* WARNING: Removing unreachable block (ram,0x00475ed7) */
+/* WARNING: Removing unreachable block (ram,0x00474830) */
+/* WARNING: Removing unreachable block (ram,0x00475d4c) */
+/* WARNING: Removing unreachable block (ram,0x00476a68) */
+/* WARNING: Removing unreachable block (ram,0x00474798) */
+/* WARNING: Removing unreachable block (ram,0x004747bb) */
+/* WARNING: Removing unreachable block (ram,0x0047603f) */
+/* WARNING: Removing unreachable block (ram,0x004758bc) */
+/* WARNING: Removing unreachable block (ram,0x00475ef0) */
+/* WARNING: Removing unreachable block (ram,0x00475ef6) */
+/* WARNING: Removing unreachable block (ram,0x004747c1) */
+/* WARNING: Removing unreachable block (ram,0x004748b3) */
+/* WARNING: Removing unreachable block (ram,0x004748bf) */
+/* WARNING: Removing unreachable block (ram,0x004748c5) */
+/* WARNING: Removing unreachable block (ram,0x00476a8d) */
+/* WARNING: Removing unreachable block (ram,0x004760bd) */
+/* WARNING: Removing unreachable block (ram,0x00474dca) */
+/* WARNING: Removing unreachable block (ram,0x00475efc) */
+/* WARNING: Removing unreachable block (ram,0x00474d29) */
+/* WARNING: Removing unreachable block (ram,0x00474ec1) */
+/* WARNING: Removing unreachable block (ram,0x00475ed2) */
+/* WARNING: Removing unreachable block (ram,0x00475617) */
+/* WARNING: Removing unreachable block (ram,0x0047475f) */
+/* WARNING: Removing unreachable block (ram,0x00476b38) */
+/* WARNING: Removing unreachable block (ram,0x00474ffc) */
+/* WARNING: Removing unreachable block (ram,0x00476150) */
+/* WARNING: Removing unreachable block (ram,0x00475218) */
+/* WARNING: Removing unreachable block (ram,0x00476298) */
+/* WARNING: Removing unreachable block (ram,0x004758e4) */
+/* WARNING: Removing unreachable block (ram,0x0047486f) */
+/* WARNING: Removing unreachable block (ram,0x00475789) */
+/* WARNING: Removing unreachable block (ram,0x00475d9d) */
+/* WARNING: Removing unreachable block (ram,0x004755c8) */
+/* WARNING: Removing unreachable block (ram,0x00476988) */
+/* WARNING: Removing unreachable block (ram,0x00474bc8) */
+/* WARNING: Removing unreachable block (ram,0x00474cb8) */
+/* WARNING: Removing unreachable block (ram,0x004759f2) */
+/* WARNING: Removing unreachable block (ram,0x0040c15e) */
+/* WARNING: Removing unreachable block (ram,0x0047644a) */
+/* WARNING: Removing unreachable block (ram,0x00476450) */
+/* WARNING: Removing unreachable block (ram,0x004750ab) */
+/* WARNING: Removing unreachable block (ram,0x00474b59) */
+/* WARNING: Removing unreachable block (ram,0x004750b1) */
+/* WARNING: Removing unreachable block (ram,0x00475824) */
+/* WARNING: Removing unreachable block (ram,0x004750c5) */
+/* WARNING: Removing unreachable block (ram,0x004750cb) */
+/* WARNING: Removing unreachable block (ram,0x00474c74) */
+/* WARNING: Removing unreachable block (ram,0x00474ef2) */
+/* WARNING: Removing unreachable block (ram,0x004765f5) */
+/* WARNING: Removing unreachable block (ram,0x00474c7a) */
+/* WARNING: Removing unreachable block (ram,0x00476bb5) */
+/* WARNING: Removing unreachable block (ram,0x00476778) */
+/* WARNING: Removing unreachable block (ram,0x00474c8e) */
+/* WARNING: Removing unreachable block (ram,0x0047683c) */
+/* WARNING: Removing unreachable block (ram,0x00474998) */
+/* WARNING: Removing unreachable block (ram,0x00474c94) */
+/* WARNING: Removing unreachable block (ram,0x0047571e) */
+/* WARNING: Removing unreachable block (ram,0x00476409) */
+/* WARNING: Removing unreachable block (ram,0x00475476) */
+/* WARNING: Removing unreachable block (ram,0x00475347) */
+/* WARNING: Removing unreachable block (ram,0x00474d70) */
+/* WARNING: Removing unreachable block (ram,0x0040c0e0) */
+/* WARNING: Removing unreachable block (ram,0x004767e1) */
+/* WARNING: Removing unreachable block (ram,0x00476b1e) */
+/* WARNING: Removing unreachable block (ram,0x00475592) */
+/* WARNING: Removing unreachable block (ram,0x00475a58) */
+/* WARNING: Removing unreachable block (ram,0x0047690f) */
+/* WARNING: Removing unreachable block (ram,0x0040c122) */
+/* WARNING: Removing unreachable block (ram,0x00475a6c) */
+/* WARNING: Removing unreachable block (ram,0x00475a72) */
+/* WARNING: Removing unreachable block (ram,0x0040c0f2) */
+/* WARNING: Removing unreachable block (ram,0x00476b24) */
+/* WARNING: Removing unreachable block (ram,0x0040c02c) */
+/* WARNING: Removing unreachable block (ram,0x0047557c) */
+/* WARNING: Removing unreachable block (ram,0x00475f99) */
+/* WARNING: Removing unreachable block (ram,0x004763a8) */
+/* WARNING: Removing unreachable block (ram,0x00475582) */
+/* WARNING: Removing unreachable block (ram,0x004746f1) */
+/* WARNING: Removing unreachable block (ram,0x00476e2d) */
+/* WARNING: Removing unreachable block (ram,0x0047523e) */
+/* WARNING: Removing unreachable block (ram,0x004754cd) */
+/* WARNING: Removing unreachable block (ram,0x004755d9) */
+/* WARNING: Removing unreachable block (ram,0x00474de5) */
+/* WARNING: Removing unreachable block (ram,0x004762ae) */
+/* WARNING: Removing unreachable block (ram,0x004746f2) */
+
+void stub_474a3c(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+                    /* WARNING: Could not recover jumptable at 0x0040c020. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __vbaChkstk();
+  return;
+}
+
+
+========================================
+// Function stub_474c94 @ 0x474c94 (size=16)
+
+void stub_474c94(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0040c020. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __vbaChkstk();
+  return;
+}
+
+
+========================================
+// Function stub_474ec1 @ 0x474ec1 (size=30)
+
+undefined4 stub_474ec1(undefined4 param_1)
+
+{
+  return param_1;
+}
+
+
+========================================
+// Function stub_4754cd @ 0x4754cd (size=15)
+
+uint stub_4754cd(uint param_1)
+
+{
+  return param_1 ^ 0x5438a38a;
+}
+
+
+========================================
+// Function stub_475789 @ 0x475789 (size=90)
+
+/* WARNING: Possible PIC construction at 0x004757a4: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x004757a9) */
+/* WARNING: Removing unreachable block (ram,0x00475d9d) */
+/* WARNING: Removing unreachable block (ram,0x004755c8) */
+/* WARNING: Removing unreachable block (ram,0x00474c94) */
+
+void stub_475789(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+                    /* WARNING: Could not recover jumptable at 0x0040c020. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __vbaChkstk();
+  return;
+}
+
+
+========================================
+// Function stub_4760f8 @ 0x4760f8 (size=80)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void stub_4760f8(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined1 auStack_38 [4];
+  undefined *puStack_34;
+  undefined4 uStack_2c;
+  undefined1 *puStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  undefined1 *puStack_c;
+  undefined *puStack_8;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+  func_0x0040c020();
+  puStack_c = &stack0xffffffe0;
+  puStack_8 = &UNK_00401530;
+  uStack_24 = _DAT_0086c2f4;
+  puStack_28 = auStack_38;
+  uStack_2c = 0x476876;
+  func_0x0040c0f8();
+  uStack_2c = 0;
+  puStack_34 = &UNK_004751dc;
+                    /* WARNING: Could not recover jumptable at 0x0040c122. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __vbaDerefAry1();
+  return;
+}
+
+
+========================================
+// Function stub_476150 @ 0x476150 (size=4223)
+
+/* WARNING (jumptable): Unable to track spacebase fully for stack */
+/* WARNING: Possible PIC construction at 0x0047616d: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475284: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475299: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00474777: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a98: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004757a4: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0047499f: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749b7: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749cf: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749e7: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004749ff: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476793: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x0047661b: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004750d3: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475168: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004762db: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475910: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476467: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476113: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475dc7: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475955: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00474a89: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a19: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a35: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475722: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475734: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00475a76: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476e28: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476e9f: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x004765af: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476d79: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x00476d8b: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x00476d7e) */
+/* WARNING: Removing unreachable block (ram,0x004765b4) */
+/* WARNING: Removing unreachable block (ram,0x00475b68) */
+/* WARNING: Removing unreachable block (ram,0x00476ea4) */
+/* WARNING: Removing unreachable block (ram,0x00476e2d) */
+/* WARNING: Removing unreachable block (ram,0x0047523e) */
+/* WARNING: Removing unreachable block (ram,0x00475a7b) */
+/* WARNING: Removing unreachable block (ram,0x00475739) */
+/* WARNING: Removing unreachable block (ram,0x00475727) */
+/* WARNING: Removing unreachable block (ram,0x00475a3a) */
+/* WARNING: Removing unreachable block (ram,0x00475a1e) */
+/* WARNING: Removing unreachable block (ram,0x00474a8e) */
+/* WARNING: Removing unreachable block (ram,0x00475c42) */
+/* WARNING: Removing unreachable block (ram,0x00475c4e) */
+/* WARNING: Removing unreachable block (ram,0x00476833) */
+/* WARNING: Removing unreachable block (ram,0x0047595a) */
+/* WARNING: Removing unreachable block (ram,0x00475970) */
+/* WARNING: Removing unreachable block (ram,0x00476227) */
+/* WARNING: Removing unreachable block (ram,0x00476230) */
+/* WARNING: Removing unreachable block (ram,0x00474a83) */
+/* WARNING: Removing unreachable block (ram,0x00475dcc) */
+/* WARNING: Removing unreachable block (ram,0x00476118) */
+/* WARNING: Removing unreachable block (ram,0x00476867) */
+/* WARNING: Removing unreachable block (ram,0x0047646c) */
+/* WARNING: Removing unreachable block (ram,0x004760f8) */
+/* WARNING: Removing unreachable block (ram,0x00475915) */
+/* WARNING: Removing unreachable block (ram,0x004762e0) */
+/* WARNING: Removing unreachable block (ram,0x0047516d) */
+/* WARNING: Removing unreachable block (ram,0x004750d8) */
+/* WARNING: Removing unreachable block (ram,0x00476598) */
+/* WARNING: Removing unreachable block (ram,0x004750e4) */
+/* WARNING: Removing unreachable block (ram,0x00476620) */
+/* WARNING: Removing unreachable block (ram,0x00476a46) */
+/* WARNING: Removing unreachable block (ram,0x00476a4c) */
+/* WARNING: Removing unreachable block (ram,0x00476000) */
+/* WARNING: Removing unreachable block (ram,0x00476798) */
+/* WARNING: Removing unreachable block (ram,0x0047548d) */
+/* WARNING: Removing unreachable block (ram,0x00475ab4) */
+/* WARNING: Removing unreachable block (ram,0x00475ac2) */
+/* WARNING: Removing unreachable block (ram,0x00475ac8) */
+/* WARNING: Removing unreachable block (ram,0x00476e77) */
+/* WARNING: Removing unreachable block (ram,0x00474a04) */
+/* WARNING: Removing unreachable block (ram,0x004749ec) */
+/* WARNING: Removing unreachable block (ram,0x004749d4) */
+/* WARNING: Removing unreachable block (ram,0x004749bc) */
+/* WARNING: Removing unreachable block (ram,0x004749a4) */
+/* WARNING: Removing unreachable block (ram,0x004757a9) */
+/* WARNING: Removing unreachable block (ram,0x00475d9d) */
+/* WARNING: Removing unreachable block (ram,0x004755c8) */
+/* WARNING: Removing unreachable block (ram,0x00475a9d) */
+/* WARNING: Removing unreachable block (ram,0x0047477c) */
+/* WARNING: Removing unreachable block (ram,0x00474792) */
+/* WARNING: Removing unreachable block (ram,0x004768b5) */
+/* WARNING: Removing unreachable block (ram,0x0047529e) */
+/* WARNING: Removing unreachable block (ram,0x00475289) */
+/* WARNING: Removing unreachable block (ram,0x00476172) */
+/* WARNING: Removing unreachable block (ram,0x0047524d) */
+/* WARNING: Removing unreachable block (ram,0x00475268) */
+/* WARNING: Removing unreachable block (ram,0x0047666e) */
+/* WARNING: Removing unreachable block (ram,0x00476524) */
+/* WARNING: Removing unreachable block (ram,0x00474dd9) */
+/* WARNING: Removing unreachable block (ram,0x00474ddf) */
+/* WARNING: Removing unreachable block (ram,0x00476b29) */
+/* WARNING: Removing unreachable block (ram,0x00476b32) */
+/* WARNING: Removing unreachable block (ram,0x00475e15) */
+/* WARNING: Removing unreachable block (ram,0x00476e47) */
+/* WARNING: Removing unreachable block (ram,0x00474753) */
+/* WARNING: Removing unreachable block (ram,0x00474759) */
+/* WARNING: Removing unreachable block (ram,0x00474d18) */
+/* WARNING: Removing unreachable block (ram,0x00474d23) */
+/* WARNING: Removing unreachable block (ram,0x00474a6e) */
+/* WARNING: Removing unreachable block (ram,0x00474db0) */
+/* WARNING: Removing unreachable block (ram,0x00474db6) */
+/* WARNING: Removing unreachable block (ram,0x0047663e) */
+/* WARNING: Removing unreachable block (ram,0x00474dbc) */
+/* WARNING: Removing unreachable block (ram,0x00474dc4) */
+/* WARNING: Removing unreachable block (ram,0x00476db7) */
+/* WARNING: Removing unreachable block (ram,0x00476a52) */
+/* WARNING: Removing unreachable block (ram,0x00476a62) */
+/* WARNING: Removing unreachable block (ram,0x00475d3d) */
+/* WARNING: Removing unreachable block (ram,0x00475d46) */
+/* WARNING: Removing unreachable block (ram,0x00475f12) */
+/* WARNING: Removing unreachable block (ram,0x00475d4c) */
+/* WARNING: Removing unreachable block (ram,0x00476a68) */
+/* WARNING: Removing unreachable block (ram,0x00474798) */
+/* WARNING: Removing unreachable block (ram,0x004747bb) */
+/* WARNING: Removing unreachable block (ram,0x0047603f) */
+/* WARNING: Removing unreachable block (ram,0x004747c1) */
+/* WARNING: Removing unreachable block (ram,0x004748b3) */
+/* WARNING: Removing unreachable block (ram,0x004748bf) */
+/* WARNING: Removing unreachable block (ram,0x004748c5) */
+/* WARNING: Removing unreachable block (ram,0x00476a8d) */
+/* WARNING: Removing unreachable block (ram,0x004760bd) */
+/* WARNING: Removing unreachable block (ram,0x0047639c) */
+/* WARNING: Removing unreachable block (ram,0x004763a2) */
+/* WARNING: Removing unreachable block (ram,0x00476dd1) */
+/* WARNING: Removing unreachable block (ram,0x0047612a) */
+/* WARNING: Removing unreachable block (ram,0x00476136) */
+/* WARNING: Removing unreachable block (ram,0x00474eb9) */
+/* WARNING: Removing unreachable block (ram,0x0047665c) */
+/* WARNING: Removing unreachable block (ram,0x00475e10) */
+/* WARNING: Removing unreachable block (ram,0x00475093) */
+/* WARNING: Removing unreachable block (ram,0x0047509f) */
+/* WARNING: Removing unreachable block (ram,0x00474b91) */
+/* WARNING: Removing unreachable block (ram,0x00474ba1) */
+/* WARNING: Removing unreachable block (ram,0x004759cb) */
+/* WARNING: Removing unreachable block (ram,0x004765d9) */
+/* WARNING: Removing unreachable block (ram,0x004765ef) */
+/* WARNING: Removing unreachable block (ram,0x00476b6b) */
+/* WARNING: Removing unreachable block (ram,0x004766e3) */
+/* WARNING: Removing unreachable block (ram,0x00476b78) */
+/* WARNING: Removing unreachable block (ram,0x00474ba7) */
+/* WARNING: Removing unreachable block (ram,0x004754cd) */
+/* WARNING: Removing unreachable block (ram,0x004755d9) */
+/* WARNING: Removing unreachable block (ram,0x00476668) */
+/* WARNING: Removing unreachable block (ram,0x00475bad) */
+/* WARNING: Removing unreachable block (ram,0x00476972) */
+/* WARNING: Removing unreachable block (ram,0x004757cc) */
+/* WARNING: Removing unreachable block (ram,0x00475d08) */
+/* WARNING: Removing unreachable block (ram,0x00475d1c) */
+/* WARNING: Removing unreachable block (ram,0x0047671f) */
+/* WARNING: Removing unreachable block (ram,0x00475d22) */
+/* WARNING: Removing unreachable block (ram,0x00476982) */
+/* WARNING: Removing unreachable block (ram,0x0047681c) */
+/* WARNING: Removing unreachable block (ram,0x004760c8) */
+/* WARNING: Removing unreachable block (ram,0x004760d8) */
+/* WARNING: Removing unreachable block (ram,0x004752bb) */
+/* WARNING: Removing unreachable block (ram,0x004752c4) */
+/* WARNING: Removing unreachable block (ram,0x004760de) */
+/* WARNING: Removing unreachable block (ram,0x00474855) */
+/* WARNING: Removing unreachable block (ram,0x00474869) */
+/* WARNING: Removing unreachable block (ram,0x004766a7) */
+/* WARNING: Removing unreachable block (ram,0x00476236) */
+/* WARNING: Removing unreachable block (ram,0x0047625e) */
+/* WARNING: Removing unreachable block (ram,0x00476264) */
+/* WARNING: Removing unreachable block (ram,0x00476273) */
+/* WARNING: Removing unreachable block (ram,0x00476490) */
+/* WARNING: Removing unreachable block (ram,0x004764a0) */
+/* WARNING: Removing unreachable block (ram,0x00474f59) */
+/* WARNING: Removing unreachable block (ram,0x00476bea) */
+/* WARNING: Removing unreachable block (ram,0x00476bfe) */
+/* WARNING: Removing unreachable block (ram,0x004752ca) */
+/* WARNING: Removing unreachable block (ram,0x004766b6) */
+/* WARNING: Removing unreachable block (ram,0x004766c6) */
+/* WARNING: Removing unreachable block (ram,0x00476d1f) */
+/* WARNING: Removing unreachable block (ram,0x0047536b) */
+/* WARNING: Removing unreachable block (ram,0x00476d28) */
+/* WARNING: Removing unreachable block (ram,0x00475ff8) */
+/* WARNING: Removing unreachable block (ram,0x004766cc) */
+/* WARNING: Removing unreachable block (ram,0x00476279) */
+/* WARNING: Removing unreachable block (ram,0x00476292) */
+/* WARNING: Removing unreachable block (ram,0x00475205) */
+/* WARNING: Removing unreachable block (ram,0x00475212) */
+/* WARNING: Removing unreachable block (ram,0x00476298) */
+/* WARNING: Removing unreachable block (ram,0x004758e4) */
+/* WARNING: Removing unreachable block (ram,0x00474fa4) */
+/* WARNING: Removing unreachable block (ram,0x00474faa) */
+/* WARNING: Removing unreachable block (ram,0x00475b29) */
+/* WARNING: Removing unreachable block (ram,0x004755de) */
+/* WARNING: Removing unreachable block (ram,0x00476a96) */
+/* WARNING: Removing unreachable block (ram,0x00476aab) */
+/* WARNING: Removing unreachable block (ram,0x00476d2e) */
+/* WARNING: Removing unreachable block (ram,0x00476ab1) */
+/* WARNING: Removing unreachable block (ram,0x00476ac5) */
+/* WARNING: Removing unreachable block (ram,0x00474fb0) */
+/* WARNING: Removing unreachable block (ram,0x00474fc9) */
+/* WARNING: Removing unreachable block (ram,0x00476992) */
+/* WARNING: Removing unreachable block (ram,0x00474b4d) */
+/* WARNING: Removing unreachable block (ram,0x00476a17) */
+/* WARNING: Removing unreachable block (ram,0x00476b7e) */
+/* WARNING: Removing unreachable block (ram,0x00476b9e) */
+/* WARNING: Removing unreachable block (ram,0x00474e62) */
+/* WARNING: Removing unreachable block (ram,0x00474fcf) */
+/* WARNING: Removing unreachable block (ram,0x00474b61) */
+/* WARNING: Removing unreachable block (ram,0x00474b67) */
+/* WARNING: Removing unreachable block (ram,0x00474b6d) */
+/* WARNING: Removing unreachable block (ram,0x004759e6) */
+/* WARNING: Removing unreachable block (ram,0x004759ec) */
+/* WARNING: Removing unreachable block (ram,0x004752a9) */
+/* WARNING: Removing unreachable block (ram,0x00474c4b) */
+/* WARNING: Removing unreachable block (ram,0x00476b4f) */
+/* WARNING: Removing unreachable block (ram,0x00476b5c) */
+/* WARNING: Removing unreachable block (ram,0x00475ee0) */
+/* WARNING: Removing unreachable block (ram,0x00475eea) */
+/* WARNING: Removing unreachable block (ram,0x00475375) */
+/* WARNING: Removing unreachable block (ram,0x00476b62) */
+/* WARNING: Removing unreachable block (ram,0x0047643b) */
+/* WARNING: Removing unreachable block (ram,0x00474c68) */
+/* WARNING: Removing unreachable block (ram,0x00476846) */
+/* WARNING: Removing unreachable block (ram,0x00476941) */
+/* WARNING: Removing unreachable block (ram,0x00476956) */
+/* WARNING: Removing unreachable block (ram,0x00476932) */
+/* WARNING: Removing unreachable block (ram,0x0047693b) */
+/* WARNING: Removing unreachable block (ram,0x00476184) */
+/* WARNING: Removing unreachable block (ram,0x00474c6e) */
+/* WARNING: Removing unreachable block (ram,0x00475fe1) */
+/* WARNING: Removing unreachable block (ram,0x00475b07) */
+/* WARNING: Removing unreachable block (ram,0x00475fe7) */
+/* WARNING: Removing unreachable block (ram,0x00475fed) */
+/* WARNING: Removing unreachable block (ram,0x004750a5) */
+/* WARNING: Removing unreachable block (ram,0x004750ab) */
+/* WARNING: Removing unreachable block (ram,0x00474b59) */
+/* WARNING: Removing unreachable block (ram,0x004767aa) */
+/* WARNING: Removing unreachable block (ram,0x004757fe) */
+/* WARNING: Removing unreachable block (ram,0x0047580d) */
+/* WARNING: Removing unreachable block (ram,0x00475818) */
+/* WARNING: Removing unreachable block (ram,0x004759a8) */
+/* WARNING: Removing unreachable block (ram,0x004767b6) */
+/* WARNING: Removing unreachable block (ram,0x00475cc1) */
+/* WARNING: Removing unreachable block (ram,0x004767bc) */
+/* WARNING: Removing unreachable block (ram,0x004767c2) */
+/* WARNING: Removing unreachable block (ram,0x004757bb) */
+/* WARNING: Removing unreachable block (ram,0x004767c8) */
+/* WARNING: Removing unreachable block (ram,0x004767db) */
+/* WARNING: Removing unreachable block (ram,0x00474f02) */
+/* WARNING: Removing unreachable block (ram,0x00475300) */
+/* WARNING: Removing unreachable block (ram,0x00474d57) */
+/* WARNING: Removing unreachable block (ram,0x00474d6a) */
+/* WARNING: Removing unreachable block (ram,0x0047656b) */
+/* WARNING: Removing unreachable block (ram,0x00474e02) */
+/* WARNING: Removing unreachable block (ram,0x00474e0e) */
+/* WARNING: Removing unreachable block (ram,0x0047501c) */
+/* WARNING: Removing unreachable block (ram,0x00474e14) */
+/* WARNING: Removing unreachable block (ram,0x0047533b) */
+/* WARNING: Removing unreachable block (ram,0x00475341) */
+/* WARNING: Removing unreachable block (ram,0x00476a32) */
+/* WARNING: Removing unreachable block (ram,0x00475e7b) */
+/* WARNING: Removing unreachable block (ram,0x00475e81) */
+/* WARNING: Removing unreachable block (ram,0x00474e33) */
+/* WARNING: Removing unreachable block (ram,0x00475936) */
+/* WARNING: Removing unreachable block (ram,0x00475949) */
+/* WARNING: Removing unreachable block (ram,0x00476573) */
+/* WARNING: Removing unreachable block (ram,0x00476583) */
+/* WARNING: Removing unreachable block (ram,0x00474bb9) */
+/* WARNING: Removing unreachable block (ram,0x00475e87) */
+/* WARNING: Removing unreachable block (ram,0x00475416) */
+/* WARNING: Removing unreachable block (ram,0x0047541c) */
+/* WARNING: Removing unreachable block (ram,0x0047692a) */
+/* WARNING: Removing unreachable block (ram,0x004746fe) */
+/* WARNING: Removing unreachable block (ram,0x00474704) */
+/* WARNING: Removing unreachable block (ram,0x00475422) */
+/* WARNING: Removing unreachable block (ram,0x00476acb) */
+/* WARNING: Removing unreachable block (ram,0x00475428) */
+/* WARNING: Removing unreachable block (ram,0x00476a7a) */
+/* WARNING: Removing unreachable block (ram,0x00476a87) */
+/* WARNING: Removing unreachable block (ram,0x0047542e) */
+/* WARNING: Removing unreachable block (ram,0x00475434) */
+/* WARNING: Removing unreachable block (ram,0x004761fb) */
+/* WARNING: Removing unreachable block (ram,0x004760a5) */
+/* WARNING: Removing unreachable block (ram,0x00474f43) */
+/* WARNING: Removing unreachable block (ram,0x00474f49) */
+/* WARNING: Removing unreachable block (ram,0x00474f4f) */
+/* WARNING: Removing unreachable block (ram,0x0047543a) */
+/* WARNING: Removing unreachable block (ram,0x00475470) */
+/* WARNING: Removing unreachable block (ram,0x004763ea) */
+/* WARNING: Removing unreachable block (ram,0x004758b0) */
+/* WARNING: Removing unreachable block (ram,0x004758b6) */
+/* WARNING: Removing unreachable block (ram,0x004764a6) */
+/* WARNING: Removing unreachable block (ram,0x0047566c) */
+/* WARNING: Removing unreachable block (ram,0x00474c33) */
+/* WARNING: Removing unreachable block (ram,0x00475689) */
+/* WARNING: Removing unreachable block (ram,0x00476e64) */
+/* WARNING: Removing unreachable block (ram,0x00474df6) */
+/* WARNING: Removing unreachable block (ram,0x00474dfc) */
+/* WARNING: Removing unreachable block (ram,0x0047568f) */
+/* WARNING: Removing unreachable block (ram,0x004756b4) */
+/* WARNING: Removing unreachable block (ram,0x00476300) */
+/* WARNING: Removing unreachable block (ram,0x00476309) */
+/* WARNING: Removing unreachable block (ram,0x00474e89) */
+/* WARNING: Removing unreachable block (ram,0x00476ce7) */
+/* WARNING: Removing unreachable block (ram,0x00474f68) */
+/* WARNING: Removing unreachable block (ram,0x00474f6e) */
+/* WARNING: Removing unreachable block (ram,0x0047630f) */
+/* WARNING: Removing unreachable block (ram,0x004746f8) */
+/* WARNING: Removing unreachable block (ram,0x004756ba) */
+/* WARNING: Removing unreachable block (ram,0x00476650) */
+/* WARNING: Removing unreachable block (ram,0x00476656) */
+/* WARNING: Removing unreachable block (ram,0x00474ca4) */
+/* WARNING: Removing unreachable block (ram,0x004756dc) */
+/* WARNING: Removing unreachable block (ram,0x004748d7) */
+/* WARNING: Removing unreachable block (ram,0x004748e2) */
+/* WARNING: Removing unreachable block (ram,0x004761e4) */
+/* WARNING: Removing unreachable block (ram,0x004748e8) */
+/* WARNING: Removing unreachable block (ram,0x00474dea) */
+/* WARNING: Removing unreachable block (ram,0x004754fb) */
+/* WARNING: Removing unreachable block (ram,0x00475507) */
+/* WARNING: Removing unreachable block (ram,0x00474abc) */
+/* WARNING: Removing unreachable block (ram,0x00474812) */
+/* WARNING: Removing unreachable block (ram,0x004768a6) */
+/* WARNING: Removing unreachable block (ram,0x00475667) */
+/* WARNING: Removing unreachable block (ram,0x0047481e) */
+/* WARNING: Removing unreachable block (ram,0x0047500d) */
+/* WARNING: Removing unreachable block (ram,0x00476444) */
+/* WARNING: Removing unreachable block (ram,0x0047644a) */
+/* WARNING: Removing unreachable block (ram,0x00476450) */
+/* WARNING: Removing unreachable block (ram,0x00474824) */
+/* WARNING: Removing unreachable block (ram,0x00475db4) */
+/* WARNING: Removing unreachable block (ram,0x00474f79) */
+/* WARNING: Removing unreachable block (ram,0x00474f7f) */
+/* WARNING: Removing unreachable block (ram,0x00475fa3) */
+/* WARNING: Removing unreachable block (ram,0x004751a5) */
+/* WARNING: Removing unreachable block (ram,0x00474f85) */
+/* WARNING: Removing unreachable block (ram,0x00476425) */
+/* WARNING: Removing unreachable block (ram,0x00474f9e) */
+/* WARNING: Removing unreachable block (ram,0x0047695c) */
+/* WARNING: Removing unreachable block (ram,0x0047696c) */
+/* WARNING: Removing unreachable block (ram,0x00474f11) */
+/* WARNING: Removing unreachable block (ram,0x004755fb) */
+/* WARNING: Removing unreachable block (ram,0x00474f2a) */
+/* WARNING: Removing unreachable block (ram,0x00474f30) */
+/* WARNING: Removing unreachable block (ram,0x00475dba) */
+/* WARNING: Removing unreachable block (ram,0x00476589) */
+/* WARNING: Removing unreachable block (ram,0x004761ec) */
+/* WARNING: Removing unreachable block (ram,0x00474d90) */
+/* WARNING: Removing unreachable block (ram,0x00474d96) */
+/* WARNING: Removing unreachable block (ram,0x00474e42) */
+/* WARNING: Removing unreachable block (ram,0x004753f7) */
+/* WARNING: Removing unreachable block (ram,0x004759fc) */
+/* WARNING: Removing unreachable block (ram,0x00475a02) */
+/* WARNING: Removing unreachable block (ram,0x00474ac4) */
+/* WARNING: Removing unreachable block (ram,0x00474ad0) */
+/* WARNING: Removing unreachable block (ram,0x00474ad6) */
+/* WARNING: Removing unreachable block (ram,0x00475a08) */
+/* WARNING: Removing unreachable block (ram,0x004753fd) */
+/* WARNING: Removing unreachable block (ram,0x00475403) */
+/* WARNING: Removing unreachable block (ram,0x004768e2) */
+/* WARNING: Removing unreachable block (ram,0x00474aa6) */
+/* WARNING: Removing unreachable block (ram,0x00475218) */
+/* WARNING: Removing unreachable block (ram,0x00475582) */
+/* WARNING: Removing unreachable block (ram,0x004768ee) */
+/* WARNING: Removing unreachable block (ram,0x00476748) */
+/* WARNING: Removing unreachable block (ram,0x0047577f) */
+/* WARNING: Removing unreachable block (ram,0x00476754) */
+/* WARNING: Removing unreachable block (ram,0x0047594f) */
+/* WARNING: Removing unreachable block (ram,0x0047675a) */
+/* WARNING: Removing unreachable block (ram,0x004762c2) */
+/* WARNING: Removing unreachable block (ram,0x004768f4) */
+/* WARNING: Removing unreachable block (ram,0x00475e27) */
+/* WARNING: Removing unreachable block (ram,0x00475e3e) */
+/* WARNING: Removing unreachable block (ram,0x004758f8) */
+/* WARNING: Removing unreachable block (ram,0x00475903) */
+/* WARNING: Removing unreachable block (ram,0x00475997) */
+/* WARNING: Removing unreachable block (ram,0x00475fb2) */
+/* WARNING: Removing unreachable block (ram,0x00475fc5) */
+/* WARNING: Removing unreachable block (ram,0x00475fcb) */
+/* WARNING: Removing unreachable block (ram,0x00476ba9) */
+/* WARNING: Removing unreachable block (ram,0x00476baf) */
+/* WARNING: Removing unreachable block (ram,0x00475fdb) */
+/* WARNING: Removing unreachable block (ram,0x00474e50) */
+/* WARNING: Removing unreachable block (ram,0x00475909) */
+/* WARNING: Removing unreachable block (ram,0x00475e44) */
+/* WARNING: Removing unreachable block (ram,0x00475dc0) */
+/* WARNING: Removing unreachable block (ram,0x0047482a) */
+/* WARNING: Removing unreachable block (ram,0x00475b99) */
+/* WARNING: Removing unreachable block (ram,0x00475ed7) */
+/* WARNING: Removing unreachable block (ram,0x00474830) */
+/* WARNING: Removing unreachable block (ram,0x0047550d) */
+/* WARNING: Removing unreachable block (ram,0x00475529) */
+/* WARNING: Removing unreachable block (ram,0x0047552f) */
+/* WARNING: Removing unreachable block (ram,0x00476895) */
+/* WARNING: Removing unreachable block (ram,0x00474b27) */
+/* WARNING: Removing unreachable block (ram,0x00474f74) */
+/* WARNING: Removing unreachable block (ram,0x004758bc) */
+/* WARNING: Removing unreachable block (ram,0x00475ef0) */
+/* WARNING: Removing unreachable block (ram,0x00475ef6) */
+/* WARNING: Removing unreachable block (ram,0x004754e9) */
+/* WARNING: Removing unreachable block (ram,0x00476ad5) */
+/* WARNING: Removing unreachable block (ram,0x00476af2) */
+/* WARNING: Removing unreachable block (ram,0x00476b0c) */
+/* WARNING: Removing unreachable block (ram,0x004763c3) */
+/* WARNING: Removing unreachable block (ram,0x00476b12) */
+/* WARNING: Removing unreachable block (ram,0x00474ff2) */
+/* WARNING: Removing unreachable block (ram,0x00476e0b) */
+/* WARNING: Removing unreachable block (ram,0x00476b18) */
+/* WARNING: Removing unreachable block (ram,0x00475c54) */
+/* WARNING: Removing unreachable block (ram,0x00474dcf) */
+/* WARNING: Removing unreachable block (ram,0x00475c5a) */
+/* WARNING: Removing unreachable block (ram,0x00476cbc) */
+/* WARNING: Removing unreachable block (ram,0x00475f8d) */
+/* WARNING: Removing unreachable block (ram,0x00475f93) */
+/* WARNING: Removing unreachable block (ram,0x00476dae) */
+/* WARNING: Removing unreachable block (ram,0x00475c60) */
+/* WARNING: Removing unreachable block (ram,0x00476b1e) */
+/* WARNING: Removing unreachable block (ram,0x00475592) */
+/* WARNING: Removing unreachable block (ram,0x00475a58) */
+/* WARNING: Removing unreachable block (ram,0x0047690f) */
+/* WARNING: Removing unreachable block (ram,0x00475a6c) */
+/* WARNING: Removing unreachable block (ram,0x00475a72) */
+/* WARNING: Removing unreachable block (ram,0x00476403) */
+/* WARNING: Removing unreachable block (ram,0x00475195) */
+/* WARNING: Removing unreachable block (ram,0x004756e2) */
+/* WARNING: Removing unreachable block (ram,0x004750ea) */
+/* WARNING: Removing unreachable block (ram,0x004750f0) */
+/* WARNING: Removing unreachable block (ram,0x00475976) */
+/* WARNING: Removing unreachable block (ram,0x00474cbd) */
+/* WARNING: Removing unreachable block (ram,0x0047655f) */
+/* WARNING: Removing unreachable block (ram,0x00476b24) */
+/* WARNING: Removing unreachable block (ram,0x0040c02c) */
+/* WARNING: Removing unreachable block (ram,0x00476565) */
+/* WARNING: Removing unreachable block (ram,0x00475b11) */
+/* WARNING: Removing unreachable block (ram,0x00475ccc) */
+/* WARNING: Removing unreachable block (ram,0x0047642a) */
+/* WARNING: Removing unreachable block (ram,0x00474b38) */
+/* WARNING: Removing unreachable block (ram,0x00474b3e) */
+/* WARNING: Removing unreachable block (ram,0x00475d28) */
+/* WARNING: Removing unreachable block (ram,0x00475d33) */
+/* WARNING: Removing unreachable block (ram,0x00474b44) */
+/* WARNING: Removing unreachable block (ram,0x00476430) */
+/* WARNING: Removing unreachable block (ram,0x00474be3) */
+/* WARNING: Removing unreachable block (ram,0x00475cd2) */
+/* WARNING: Removing unreachable block (ram,0x00476d9e) */
+/* WARNING: Removing unreachable block (ram,0x00475cd8) */
+/* WARNING: Removing unreachable block (ram,0x00475ce5) */
+/* WARNING: Removing unreachable block (ram,0x00474d9d) */
+/* WARNING: Removing unreachable block (ram,0x00474dab) */
+/* WARNING: Removing unreachable block (ram,0x00476436) */
+/* WARNING: Removing unreachable block (ram,0x00475ceb) */
+/* WARNING: Removing unreachable block (ram,0x004750f6) */
+/* WARNING: Removing unreachable block (ram,0x00476c04) */
+/* WARNING: Removing unreachable block (ram,0x00476a1d) */
+/* WARNING: Removing unreachable block (ram,0x00476e88) */
+/* WARNING: Removing unreachable block (ram,0x00476a2c) */
+/* WARNING: Removing unreachable block (ram,0x00475119) */
+/* WARNING: Removing unreachable block (ram,0x0047511f) */
+/* WARNING: Removing unreachable block (ram,0x00475125) */
+/* WARNING: Removing unreachable block (ram,0x004762c7) */
+/* WARNING: Removing unreachable block (ram,0x0047512b) */
+/* WARNING: Removing unreachable block (ram,0x00475718) */
+/* WARNING: Removing unreachable block (ram,0x004747f3) */
+/* WARNING: Removing unreachable block (ram,0x0047480a) */
+/* WARNING: Removing unreachable block (ram,0x0047571e) */
+/* WARNING: Removing unreachable block (ram,0x00476409) */
+/* WARNING: Removing unreachable block (ram,0x00475476) */
+/* WARNING: Removing unreachable block (ram,0x00475347) */
+/* WARNING: Removing unreachable block (ram,0x00474d70) */
+/* WARNING: Removing unreachable block (ram,0x0040c0e0) */
+/* WARNING: Removing unreachable block (ram,0x004767e1) */
+/* WARNING: Removing unreachable block (ram,0x004750b1) */
+/* WARNING: Removing unreachable block (ram,0x00475824) */
+/* WARNING: Removing unreachable block (ram,0x004750c5) */
+/* WARNING: Removing unreachable block (ram,0x00475f99) */
+/* WARNING: Removing unreachable block (ram,0x004750cb) */
+/* WARNING: Removing unreachable block (ram,0x00474c74) */
+/* WARNING: Removing unreachable block (ram,0x00474ef2) */
+/* WARNING: Removing unreachable block (ram,0x004765f5) */
+/* WARNING: Removing unreachable block (ram,0x00474c7a) */
+/* WARNING: Removing unreachable block (ram,0x00476bb5) */
+/* WARNING: Removing unreachable block (ram,0x00476778) */
+/* WARNING: Removing unreachable block (ram,0x00474c8e) */
+/* WARNING: Removing unreachable block (ram,0x0047683c) */
+/* WARNING: Removing unreachable block (ram,0x00474998) */
+/* WARNING: Removing unreachable block (ram,0x0040c0f2) */
+/* WARNING: Removing unreachable block (ram,0x004759f2) */
+/* WARNING: Removing unreachable block (ram,0x0047486f) */
+/* WARNING: Removing unreachable block (ram,0x00475789) */
+/* WARNING: Removing unreachable block (ram,0x00476988) */
+/* WARNING: Removing unreachable block (ram,0x00474bc8) */
+/* WARNING: Removing unreachable block (ram,0x00474cb8) */
+/* WARNING: Removing unreachable block (ram,0x0047613c) */
+/* WARNING: Removing unreachable block (ram,0x0047614a) */
+/* WARNING: Removing unreachable block (ram,0x00476362) */
+/* WARNING: Removing unreachable block (ram,0x00475a88) */
+/* WARNING: Removing unreachable block (ram,0x0040c15e) */
+/* WARNING: Removing unreachable block (ram,0x00476396) */
+/* WARNING: Removing unreachable block (ram,0x00475a92) */
+/* WARNING: Removing unreachable block (ram,0x004763a8) */
+/* WARNING: Removing unreachable block (ram,0x004746f1) */
+/* WARNING: Removing unreachable block (ram,0x00474dca) */
+/* WARNING: Removing unreachable block (ram,0x00475efc) */
+/* WARNING: Removing unreachable block (ram,0x00474d29) */
+/* WARNING: Removing unreachable block (ram,0x00474ec1) */
+/* WARNING: Removing unreachable block (ram,0x00475ed2) */
+/* WARNING: Removing unreachable block (ram,0x00475617) */
+/* WARNING: Removing unreachable block (ram,0x0047475f) */
+/* WARNING: Removing unreachable block (ram,0x00474de5) */
+/* WARNING: Removing unreachable block (ram,0x004762ae) */
+/* WARNING: Removing unreachable block (ram,0x004746f2) */
+/* WARNING: Removing unreachable block (ram,0x0047526e) */
+/* WARNING: Removing unreachable block (ram,0x0040c122) */
+/* WARNING: Removing unreachable block (ram,0x00476d90) */
+/* WARNING: Removing unreachable block (ram,0x0047470a) */
+/* WARNING: Removing unreachable block (ram,0x00476b38) */
+/* WARNING: Removing unreachable block (ram,0x00474ffc) */
+/* WARNING: Removing unreachable block (ram,0x00474c94) */
+
+void stub_476150(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+                    /* WARNING: Could not recover jumptable at 0x0040c020. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __vbaChkstk();
+  return;
+}
+
+
+========================================
+// Function stub_476778 @ 0x476778 (size=67)
+
+/* WARNING: Possible PIC construction at 0x00476793: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x00476798) */
+/* WARNING: Removing unreachable block (ram,0x0047548d) */
+/* WARNING: Removing unreachable block (ram,0x00475ab4) */
+/* WARNING: Removing unreachable block (ram,0x00475ac2) */
+/* WARNING: Removing unreachable block (ram,0x00474bc8) */
+/* WARNING: Removing unreachable block (ram,0x00474cb8) */
+/* WARNING: Removing unreachable block (ram,0x004746f1) */
+/* WARNING: Removing unreachable block (ram,0x00475ac8) */
+/* WARNING: Removing unreachable block (ram,0x00476e77) */
+/* WARNING: Removing unreachable block (ram,0x00474c94) */
+
+void stub_476778(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+                    /* WARNING: Could not recover jumptable at 0x0040c020. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __vbaChkstk();
+  return;
+}
+
+
+========================================
+// Function stub_476e0b @ 0x476e0b (size=52)
+
+undefined1 * stub_476e0b(void)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_14;
+  undefined *puStack_10;
+  
+  puStack_10 = &UNK_0040c026;
+  uStack_14 = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_14;
+  func_0x0040c020();
+  return &LAB_007a0af1;
+}
+
+
+========================================
+// Function stub_477160 @ 0x477160 (size=24)
+
+void stub_477160(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x00474805(param_1);
+  if (iVar1 != 0) {
+    func_0x004771bc();
+  }
+  return;
+}
+
+
+========================================
+// Function stub_477178 @ 0x477178 (size=40)
+
+undefined4 stub_477178(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = func_0x0041fb24(0,param_2,0,0);
+  func_0x0040c0e0();
+  return uVar1;
+}
+
+
+========================================
+// Function stub_4771a2 @ 0x4771a2 (size=26)
+
+void stub_4771a2(undefined4 param_1,int param_2)
+
+{
+  if (param_2 != 0) {
+    func_0x0041fb68(param_2);
+    func_0x0040c0e0();
+  }
+  return;
+}
+
+
+========================================
+// DISASM of 0x477160..0x4771bc
+0x477160: PUSH EBP
+0x477161: MOV EBP,ESP
+0x477163: PUSH dword ptr [EBP + 0x8]
+0x477166: CALL 0x00474805
+0x47716b: TEST EAX,EAX
+0x47716d: JZ 0x00477174
+0x47716f: CALL 0x004771bc
+0x477174: POP EBP
+0x477175: RET 0x4
+0x477178: PUSH EBP
+0x477179: MOV EBP,ESP
+0x47717b: PUSH 0x0
+0x47717d: PUSH 0x0
+0x47717f: JMP 0x00477183
+0x477183: PUSH dword ptr [EBP + 0xc]
+0x477186: PUSH 0x0
+0x477188: CALL 0x0041fb24
+0x47718d: MOV dword ptr [EBP + -0x8],EAX
+0x477190: CALL 0x0040c0e0
+0x477195: MOV EAX,dword ptr [EBP + -0x8]
+0x477198: MOV dword ptr [EBP + -0x4],EAX
+0x47719b: MOV EAX,dword ptr [EBP + -0x4]
+0x47719e: LEAVE
+0x47719f: RET 0x8
+0x4771a2: PUSH EBP
+0x4771a3: MOV EBP,ESP
+0x4771a5: CMP dword ptr [EBP + 0xc],0x0
+0x4771a9: JZ 0x004771b8
+0x4771ab: PUSH dword ptr [EBP + 0xc]
+0x4771ae: CALL 0x0041fb68
+0x4771b3: CALL 0x0040c0e0
+0x4771b8: POP EBP
+0x4771b9: RET 0x8
+========================================
+// DISASM of 0x474614..0x474680
+0x474614: PUSH EBP
+0x474615: MOV EBP,ESP
+0x474617: PUSH ECX
+0x474618: PUSH ECX
+0x474619: PUSH 0x40c026
+0x47461e: MOV EAX,FS:[0x0]
+0x474624: PUSH EAX
+0x474625: MOV dword ptr FS:[0x0],ESP
+0x47462c: PUSH 0x0
+0x47462e: PUSH 0x0
+0x474630: JMP 0x00474634
+0x474634: PUSH EBX
+0x474635: PUSH ESI
+0x474636: PUSH EDI
+0x474637: MOV dword ptr [EBP + -0x8],ESP
+0x47463a: MOV dword ptr [EBP + -0x4],0x4014c0
+0x474641: MOV EDX,0x41e3cc
+0x474646: LEA ECX,[EBP + -0x14]
+0x474649: CALL 0x0040c176
+0x47464e: LEA EAX,[EBP + -0x14]
+0x474651: PUSH EAX
+0x474652: CALL 0x00477160
+0x474657: LEA ECX,[EBP + -0x14]
+0x47465a: CALL 0x0040c170
+0x47465f: PUSH 0x474670
+0x474664: JMP 0x0047466f
+0x47466f: RET

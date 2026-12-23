@@ -1,0 +1,6 @@
+health=30
+fireballdmg=3
+hammerdmg=6
+shelldmg=8
+explosiondmg=10
+blockhitdmg=10

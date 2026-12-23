@@ -1,0 +1,3 @@
+Mario64 font (SM64 in-game style recreation by sinnyboi, 2018)
+Source: https://fontstruct.com/fontstructions/show/1480248/super-mario-64-font
+License: FontStruct Non-Commercial License (name table ID 13)

@@ -1,0 +1,14 @@
+# Target labels
+ libgme-populate
+# Source files and their labels
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/CMakeFiles/libgme-populate
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/CMakeFiles/libgme-populate.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/CMakeFiles/libgme-populate-complete.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/libgme-populate-prefix/src/libgme-populate-stamp/libgme-populate-build.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/libgme-populate-prefix/src/libgme-populate-stamp/libgme-populate-configure.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/libgme-populate-prefix/src/libgme-populate-stamp/libgme-populate-download.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/libgme-populate-prefix/src/libgme-populate-stamp/libgme-populate-install.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/libgme-populate-prefix/src/libgme-populate-stamp/libgme-populate-mkdir.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/libgme-populate-prefix/src/libgme-populate-stamp/libgme-populate-patch.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/libgme-populate-prefix/src/libgme-populate-stamp/libgme-populate-test.rule
+C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/_deps/libgme-subbuild/libgme-populate-prefix/src/libgme-populate-stamp/libgme-populate-update.rule

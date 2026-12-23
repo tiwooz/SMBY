@@ -1,0 +1,6 @@
+health=6
+jumpdmg=1
+nofireball=1
+nohammer=1
+noiceball=1
+noyoshi=1

@@ -1,0 +1,45 @@
+Start testing: Dec 22 05:44 GTB Standard Time
+----------------------------------------------------------
+1/2 Testing: smby_config_and_quirks
+1/2 Test: smby_config_and_quirks
+Command: "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/smby_tests.exe"
+Directory: C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug
+"smby_config_and_quirks" start time: Dec 22 05:44 GTB Standard Time
+Output:
+----------------------------------------------------------
+[PASS] Loaded real SMBX-38A config.cfg (Version=69)
+[PASS] VB6 math/rounding/quirks verified
+[PASS] Instant playtest snapshot/restore verified
+[PASS] Animation stepping verified
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"smby_config_and_quirks" end time: Dec 22 05:44 GTB Standard Time
+"smby_config_and_quirks" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: smby_phase2_subsystems
+2/2 Test: smby_phase2_subsystems
+Command: "C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug/smby_phase2_tests.exe"
+Directory: C:/Users/Pusheen/code/videdev/SMBY/build/msvc-x64-debug
+"smby_phase2_subsystems" start time: Dec 22 05:44 GTB Standard Time
+Output:
+----------------------------------------------------------
+[PASS] QImage decoded background2-1.png (1008x500), block-1.png (32x32), npc-9.png (32x32) & 8x8 pixel font atlas
+[PASS] Parsed nivl1.lvl (v69, 21 sections, 75 blocks, 0 scripts)
+[PASS] Parsed bonus1.lvl (v68, 195 blocks, 109 BGOs, 10 NPCs, 15 layers, 0 scripts)
+[PASS] TitleScreen scroll (0 -> 30), hit-testing, animation, menu & 96 levels verified
+[PASS] Playtest physics & snapshot restore verified (player landed at x=140.5, y=168)
+[PASS] Embedded SMBX-38A launcher sheet & seasonal palette interpolation verified (512x512, 16878 PNG bytes, mid=0x3234)
+[PASS] Music Jukebox track discovery verified (69 playable tracks)
+[PASS] AudioEngine random-position looping playback verified (start=4.876s)
+<end of output>
+Test time =   0.75 sec
+----------------------------------------------------------
+Test Passed.
+"smby_phase2_subsystems" end time: Dec 22 05:44 GTB Standard Time
+"smby_phase2_subsystems" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 22 05:44 GTB Standard Time
